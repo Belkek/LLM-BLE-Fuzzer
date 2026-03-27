@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM-BLEFuzz</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%230d6efd' class='bi bi-bluetooth' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='m8.543 3.948 1.316 1.316L8.543 6.58V3.948Zm0 8.104 1.316-1.316L8.543 9.42v2.632Zm-1.41-4.043L4.275 5.133l.827-.827L7.377 6.58V1.128l4.137 4.136L8.787 8.01l2.745 2.745-4.136 4.137V9.42l-2.294 2.274-.827-.827L7.133 8.01ZM7.903 16c3.498 0 5.904-1.655 5.904-8.01 0-6.335-2.406-7.99-5.903-7.99C4.407 0 2 1.655 2 8.01 2 14.344 4.407 16 7.904 16Z'/%3E%3C/svg%3E" type="image/svg+xml">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 60px;
+            background-color: #f8f9fa;
+        }
+        
+        .card {
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            transition: transform 0.2s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-header {
+            font-weight: bold;
+            border-top-left-radius: 10px !important;
+            border-top-right-radius: 10px !important;
+        }
+        
+        .device-card {
+            cursor: pointer;
+        }
+        
+        .device-card .card-body {
+            padding: 1rem;
+        }
+        
+        .device-info {
+            font-size: 0.9rem;
+        }
+        
+        #scanSpinner {
+            width: 1.5rem;
+            height: 1.5rem;
+        }
+        
+        .log-area {
+            background-color: #212529;
+            color: #f8f9fa;
+            border-radius: 5px;
+            padding: 10px;
+            font-family: monospace;
+            height: 300px;
+            overflow-y: auto;
+        }
+        
+        .log-entry {
+            margin-bottom: 5px;
+            border-bottom: 1px solid #6c757d;
+            padding-bottom: 5px;
+        }
+        
+        .log-error {
+            color: #dc3545;
+        }
+        
+        .log-warning {
+            color: #ffc107;
+        }
+        
+        .log-success {
+            color: #198754;
+        }
+        
+        #deviceDetailModal .modal-dialog {
+            max-width: 700px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/"><i class="bi bi-bluetooth"></i> LLM-BLEFuzz</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/"><i class="bi bi-house-door"></i> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/dashboard"><i class="bi bi-graph-up"></i> Dashboard</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Left Panel - Devices -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span><i class="bi bi-bluetooth"></i> BLE Devices</span>
+                            <button id="scanBtn" class="btn btn-sm btn-light">
+                                <span id="scanSpinner" class="spinner-border spinner-border-sm d-none"></span>
+                                <i class="bi bi-search"></i> Scan
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div id="deviceList" class="row">
+                            <div class="col-12 text-center py-3">
+                                <p>Click the "Scan" button to start scanning for devices.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Panel - Test Options -->
+            <div class="col-md-8">
+                <div class="card mb-3">
+                    <div class="card-header bg-success text-white">
+                        <i class="bi bi-clipboard-check"></i> Fuzzing Test Options
+                    </div>
+                    <div class="card-body">
+                        <form id="testForm">
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label for="targetDevice" class="form-label">Target Device</label>
+                                    <select id="targetDevice" class="form-select" required>
+                                        <option value="">Select a device...</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="testType" class="form-label">Test Type</label>
+                                    <select id="testType" class="form-select" required>
+                                        <option value="">Select test type...</option>
+                                        <option value="adaptiveTest">Adaptive Test</option>
+                                        <option value="serviceTest">Service Test</option>
+                                        <option value="characteristicTest">Characteristic Test</option>
+                                        <option value="pairingTest">Pairing Test</option>
+                                        <option value="securityTest">Security Test</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label for="testDuration" class="form-label">Test Duration (seconds)</label>
+                                    <input type="number" id="testDuration" class="form-control" min="10" max="3600" value="60">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="testIntensity" class="form-label">Test Intensity</label>
+                                    <select id="testIntensity" class="form-select">
+                                        <option value="low">Low</option>
+                                        <option value="medium" selected>Medium</option>
+                                        <option value="high">High</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="useLLM" checked>
+                                <label class="form-check-label" for="useLLM">
+                                    Use LLM support (for smarter test scenarios)
+                                </label>
+                            </div>
+                            
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                                <button type="button" id="generateTestBtn" class="btn btn-warning me-md-2">
+                                    <i class="bi bi-code-slash"></i> Generate Test Scenarios
+                                </button>
+                                <button type="button" id="runTestBtn" class="btn btn-success">
+                                    <i class="bi bi-play-fill"></i> Run Test
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- Log Area -->
+                <div class="card">
+                    <div class="card-header bg-dark text-white">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span><i class="bi bi-terminal"></i> Fuzzing Log</span>
+                            <button id="clearLogBtn" class="btn btn-sm btn-outline-light">
+                                <i class="bi bi-trash"></i> Clear
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-body p-0">
+                        <div id="logArea" class="log-area p-2">
+                            <div class="log-entry">
+                                <span class="text-info">[INFO]</span> LLM-BLEFuzz application started. Scan for devices to start testing.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Device Detail Modal -->
+    <div class="modal fade" id="deviceDetailModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">
+                        <i class="bi bi-bluetooth"></i> <span id="modalDeviceName">Device</span>
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <p><strong>Address:</strong> <span id="modalDeviceAddress"></span></p>
+                            <p><strong>RSSI:</strong> <span id="modalDeviceRssi"></span> dBm</p>
+                            <p><strong>Manufacturer:</strong> <span id="modalDeviceManufacturer"></span></p>
+                        </div>
+                        <div class="col-md-6">
+                            <p><strong>Services:</strong></p>
+                            <div id="modalDeviceServices" class="list-group">
+                                <div class="list-group-item">No information yet</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <p><strong>Test History:</strong></p>
+                        <div id="modalDeviceHistory" class="table-responsive">
+                            <table class="table table-sm table-bordered">
+                                <thead>
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Test Type</th>
+                                        <th>Result</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td colspan="3" class="text-center">No test history</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" id="modalTestBtn">Test This Device</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function addLogEntry(message, type = 'info') {
+            const logArea = document.getElementById('logArea');
+            if (!logArea) {
+                console.error("Log area not found!");
+                return;
+            }
+            
+            const logEntry = document.createElement('div');
+            logEntry.className = 'log-entry';
+            
+            const timestamp = new Date().toLocaleTimeString();
+            let logType = '';
+            
+            switch (type) {
+                case 'error':
+                    logType = '<span class="text-danger">[ERROR]</span>';
+                    logEntry.classList.add('log-error');
+                    break;
+                case 'warning':
+                    logType = '<span class="text-warning">[WARNING]</span>';
+                    logEntry.classList.add('log-warning');
+                    break;
+                case 'success':
+                    logType = '<span class="text-success">[SUCCESS]</span>';
+                    logEntry.classList.add('log-success');
+                    break;
+                default:
+                    logType = '<span class="text-info">[INFO]</span>';
+            }
+            
+            logEntry.innerHTML = `<span class="text-secondary">[${timestamp}]</span> ${logType} ${message}`;
+            logArea.appendChild(logEntry);
+            
+            // Auto-scroll logs
+            logArea.scrollTop = logArea.scrollHeight;
+        }
+    
+        // Code to run when the page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            // Disable test buttons initially
+            const generateTestBtn = document.getElementById('generateTestBtn');
+            const runTestBtn = document.getElementById('runTestBtn');
+            
+            generateTestBtn.disabled = true;
+            runTestBtn.disabled = true;
+            
+            // Other page initialization
+            addLogEntry("LLM-BLEFuzz application ready. Click 'Scan' button to scan for devices.", "info");
+            
+            // Enable device scan button
+            const scanBtn = document.getElementById('scanBtn');
+            scanBtn.addEventListener('click', scanDevices);
+            
+            // DOM elements
+            const scanSpinner = document.getElementById('scanSpinner');
+            const deviceList = document.getElementById('deviceList');
+            const targetDeviceSelect = document.getElementById('targetDevice');
+            const testForm = document.getElementById('testForm');
+            const logArea = document.getElementById('logArea');
+            const clearLogBtn = document.getElementById('clearLogBtn');
+            
+            // Device detail modal elements
+            const deviceDetailModal = new bootstrap.Modal(document.getElementById('deviceDetailModal'));
+            const modalDeviceName = document.getElementById('modalDeviceName');
+            const modalDeviceAddress = document.getElementById('modalDeviceAddress');
+            const modalDeviceRssi = document.getElementById('modalDeviceRssi');
+            const modalDeviceManufacturer = document.getElementById('modalDeviceManufacturer');
+            const modalDeviceServices = document.getElementById('modalDeviceServices');
+            const modalTestBtn = document.getElementById('modalTestBtn');
+            
+            // Device list
+            let devices = [];
+            
+            // Scan function
+            function scanDevices() {
+                const scanBtn = document.getElementById('scanBtn');
+                const scanSpinner = document.getElementById('scanSpinner');
+                const deviceList = document.getElementById('deviceList');
+                
+                // UI updates
+                scanBtn.disabled = true;
+                scanSpinner.classList.remove('d-none');
+                deviceList.innerHTML = '<div class="col-12 text-center py-3"><p>Scanning for devices...</p></div>';
+                
+                // Add log
+                addLogEntry("BLE device scan started...", "info");
+                
+                // API call
+                fetch('/api/scan')
+                    .then(response => response.json())
+                    .then(data => {
+                        // UI updates
+                        scanBtn.disabled = false;
+                        scanSpinner.classList.add('d-none');
+                        
+                        // Process API response in updated format
+                        if (data.success) {
+                            const devices = data.devices || [];
+                            
+                            if (devices.length > 0) {
+                                // List devices
+                                deviceList.innerHTML = '';
+                                devices.forEach(device => {
+                                    addDeviceToList(device);
+                                });
+                                
+                                // Add device count to log
+                                addLogEntry(data.message || `${devices.length} BLE devices found.`, "success");
+                                
+                                // Update target device dropdown
+                                updateTargetDeviceDropdown(devices);
+                            } else {
+                                // No devices found
+                                deviceList.innerHTML = '<div class="col-12 text-center py-3"><p>No devices found.</p><small>Make sure your device is on and discoverable.</small></div>';
+                                addLogEntry(data.message || "No BLE devices found.", "warning");
+                            }
+                        } else {
+                            // API error
+                            deviceList.innerHTML = '<div class="col-12 text-center py-3"><p>An error occurred during scanning.</p></div>';
+                            addLogEntry(`Scan error: ${data.error || "Unknown error"}`, "error");
+                        }
+                    })
+                    .catch(error => {
+                        // Network error
+                        scanBtn.disabled = false;
+                        scanSpinner.classList.add('d-none');
+                        deviceList.innerHTML = '<div class="col-12 text-center py-3"><p>An error occurred during scanning.</p></div>';
+                        addLogEntry(`Scan error: ${error.message}`, "error");
+                        console.error('Scan error:', error);
+                    });
+            }
+            
+            // Add a new device to the list
+            function addDeviceToList(device) {
+                const deviceList = document.getElementById('deviceList');
+                const deviceCard = document.createElement('div');
+                deviceCard.className = 'col-md-6 col-lg-4 mb-3';
+                
+                // Determine color based on signal strength
+                let signalClass = 'bg-secondary';
+                let signalIcon = 'reception-0';
+                
+                if (device.signal === 'Strong' || device.signal === 'Güçlü') {
+                    signalClass = 'bg-success';
+                    signalIcon = 'reception-4';
+                    device.signal = 'Strong';
+                } else if (device.signal === 'Medium' || device.signal === 'Orta') {
+                    signalClass = 'bg-warning';
+                    signalIcon = 'reception-3';
+                    device.signal = 'Medium';
+                } else if (device.signal === 'Weak' || device.signal === 'Zayıf') {
+                    signalClass = 'bg-danger';
+                    signalIcon = 'reception-1';
+                    device.signal = 'Weak';
+                }
+                
+                const deviceName = (device.original_name) ? device.original_name : device.name || 'Unnamed Device';
+                
+                deviceCard.innerHTML = `
+                    <div class="card device-card" data-address="${device.address}" data-name="${deviceName}">
+                        <div class="card-body p-2">
+                            <div class="d-flex align-items-center">
+                                <div class="me-2">
+                                    <span class="badge ${signalClass} p-2"><i class="bi bi-${signalIcon}"></i></span>
+                                </div>
+                                <div>
+                                    <h6 class="mb-0">${deviceName}</h6>
+                                    <small class="text-muted">${device.address}</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                deviceList.appendChild(deviceCard);
+                
+                // Add click event to device
+                deviceCard.querySelector('.device-card').addEventListener('click', function() {
+                    showDeviceDetail(device);
+                });
+            }
+            
+            // Scan for phone devices
+            function scanPhones() {
+                addLogEntry("Scanning for phone devices...", "info");
+                
+                fetch('/phone_scan')
+                    .then(response => response.json())
+                    .then(data => {
+                        // Process API response in updated format
+                        if (data.success) {
+                            const phones = data.devices || [];
+                            
+                            if (phones.length > 0) {
+                                addLogEntry(data.message || `${phones.length} phone devices found.`, "success");
+                                
+                                // Add phones to list
+                                phones.forEach(phone => {
+                                    addDeviceToList(phone);
+                                });
+                                
+                                // Update target device dropdown
+                                updateTargetDeviceDropdown(phones);
+                            } else {
+                                addLogEntry(data.message || "No phone devices found.", "warning");
+                            }
+                        } else {
+                            addLogEntry(`Phone scan error: ${data.error || "Unknown error"}`, "error");
+                        }
+                    })
+                    .catch(error => {
+                        addLogEntry(`Phone scan error: ${error.message}`, "error");
+                        console.error('Phone scan error:', error);
+                    });
+            }
+            
+            // Update target device dropdown
+            function updateTargetDeviceDropdown(devices) {
+                const targetDeviceSelect = document.getElementById('targetDevice');
+                
+                // Save current selection
+                const currentSelection = targetDeviceSelect.value;
+                
+                // Keep existing old options
+                const existingOptions = [...targetDeviceSelect.options].filter(option => option.value !== "");
+                const existingAddresses = existingOptions.map(option => option.value);
+                
+                // Add new devices
+                devices.forEach(device => {
+                    const deviceName = (device.original_name) ? device.original_name : device.name || 'Unnamed Device';
+                    
+                    // Add this device if it's not already in the list
+                    if (!existingAddresses.includes(device.address)) {
+                        const option = document.createElement('option');
+                        option.value = device.address;
+                        option.textContent = deviceName;
+                        targetDeviceSelect.appendChild(option);
+                    }
+                });
+                
+                // If there was a previous selection, preserve it
+                if (currentSelection) {
+                    targetDeviceSelect.value = currentSelection;
+                }
+                
+                // If there are devices in the target device dropdown, enable "Generate Test Scenarios" and "Run Test" buttons
+                const generateTestBtn = document.getElementById('generateTestBtn');
+                const runTestBtn = document.getElementById('runTestBtn');
+                
+                if (targetDeviceSelect.options.length > 1) {
+                    generateTestBtn.disabled = false;
+                    runTestBtn.disabled = false;
+                } else {
+                    generateTestBtn.disabled = true;
+                    runTestBtn.disabled = true;
+                }
+            }
+            
+            // Show device details
+            function showDeviceDetail(device) {
+                const modalDeviceName = document.getElementById('modalDeviceName');
+                const modalDeviceAddress = document.getElementById('modalDeviceAddress');
+                const modalDeviceRssi = document.getElementById('modalDeviceRssi');
+                const modalDeviceManufacturer = document.getElementById('modalDeviceManufacturer');
+                const modalDeviceServices = document.getElementById('modalDeviceServices');
+                const modalTestBtn = document.getElementById('modalTestBtn');
+        
+                const deviceName = (device.original_name) ? device.original_name : device.name || 'Unnamed Device';
+                
+                // Fill device info into modal
+                modalDeviceName.textContent = deviceName;
+                modalDeviceAddress.textContent = device.address;
+                modalDeviceRssi.textContent = device.rssi || 'Unknown';
+                modalDeviceManufacturer.textContent = device.manufacturer || 'Unknown';
+                
+                // Add device address to modal test button
+                modalTestBtn.setAttribute('data-device-address', device.address);
+                
+                // Load service info
+                modalDeviceServices.innerHTML = '<div class="list-group-item">Loading service information...</div>';
+                
+                // Get service info
+                fetch(`/services?address=${device.address}`)
+                    .then(response => response.json())
+                    .then(data => {
+                        // Handle new API response format
+                        const services = data.services || [];
+                        
+                        if (services.length > 0) {
+                            modalDeviceServices.innerHTML = '';
+                            services.forEach(service => {
+                                const serviceItem = document.createElement('div');
+                                serviceItem.className = 'list-group-item';
+                                serviceItem.innerHTML = `
+                                    <div class="fw-bold">${service.uuid}</div>
+                                    <div class="small">${service.description || 'No description'}</div>
+                                    <div class="mt-1">
+                                        <small>Characteristics: ${service.characteristics ? service.characteristics.length : 0}</small>
+                                    </div>
+                                `;
+                                modalDeviceServices.appendChild(serviceItem);
+                            });
+                        } else {
+                            modalDeviceServices.innerHTML = '<div class="list-group-item">No service information found</div>';
+                        }
+                    })
+                    .catch(error => {
+                        modalDeviceServices.innerHTML = '<div class="list-group-item text-danger">Failed to get service information</div>';
+                        addLogEntry('Error getting service information: ' + error, 'error');
+                    });
+                
+                // Show modal
+                const deviceDetailModal = new bootstrap.Modal(document.getElementById('deviceDetailModal'));
+                deviceDetailModal.show();
+            }
+            
+            // Generate test button
+            generateTestBtn.addEventListener('click', function() {
+                const deviceAddress = targetDeviceSelect.value;
+                const testType = document.getElementById('testType').value;
+                
+                if (!deviceAddress || !testType) {
+                    addLogEntry('Please select a device and test type.', 'warning');
+                    return;
+                }
+                
+                addLogEntry('Generating test scenarios...', 'info');
+                
+                const requestData = {
+                    device_address: deviceAddress,
+                    test_type: testType,
+                    use_llm: document.getElementById('useLLM').checked
+                };
+                
+                fetch('/generate_tests', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(requestData)
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.error) {
+                        throw new Error(data.error);
+                    }
+                    
+                    if (data.success) {
+                        addLogEntry(`Test scenarios successfully generated: ${data.test_count} test scenarios ready.`, 'success');
+                        if (data.test_preview && Array.isArray(data.test_preview)) {
+                            data.test_preview.forEach(test => {
+                                addLogEntry(`Test: ${test}`, 'info');
+                            });
+                        }
+                    } else {
+                        addLogEntry('Error generating test scenarios: ' + (data.message || 'Unknown error'), 'error');
+                    }
+                })
+                .catch(error => {
+                    addLogEntry('Error generating test scenarios: ' + error, 'error');
+                });
+            });
+            
+            // Run test button
+            runTestBtn.addEventListener('click', function() {
+                const deviceAddress = targetDeviceSelect.value;
+                const testType = document.getElementById('testType').value;
+                const testDuration = document.getElementById('testDuration').value;
+                const testIntensity = document.getElementById('testIntensity').value;
+                
+                if (!deviceAddress || !testType) {
+                    addLogEntry('Please select a device and test type.', 'warning');
+                    return;
+                }
+                
+                addLogEntry(`Starting test: ${testType}, Duration: ${testDuration}s, Intensity: ${testIntensity}`, 'info');
+                
+                const requestData = {
+                    device_address: deviceAddress,
+                    test_type: testType,
+                    duration: parseInt(testDuration),
+                    intensity: testIntensity,
+                    use_llm: document.getElementById('useLLM').checked
+                };
+                
+                console.log('Sending test request:', requestData);
+                
+                runTestBtn.disabled = true;
+                generateTestBtn.disabled = true;
+                
+                fetch('/run_test', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(requestData)
+                })
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! Status: ${response.status}`);
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    if (!data.success) {
+                        throw new Error(data.error || 'Unknown error');
+                    }
+                    
+                    addLogEntry('Test completed successfully!', 'success');
+                    
+                    if (data.result) {
+                        const result = data.result;
+                        
+                        if (result.test_id) {
+                            addLogEntry(`Test ID: ${result.test_id}`, 'info');
+                        }
+                        
+                        if (result.execution_time) {
+                            addLogEntry(`Execution time: ${result.execution_time.toFixed(2)}s`, 'info');
+                        }
+                        
+                        if (result.anomaly_detected) {
+                            addLogEntry('Anomaly detected during test!', 'warning');
+                        }
+                        
+
+                        if (data.message) {
+                            addLogEntry(data.message, 'success');
+                        }
+                    }
+                    
+
+                    if (data.stats) {
+                        addLogEntry(`Total test count: ${data.stats.total_tests}`, 'info');
+                        addLogEntry(`Successful tests: ${data.stats.successful_tests}`, 'info');
+                        addLogEntry(`Failed tests: ${data.stats.failed_tests}`, 'info');
+                        addLogEntry(`Detected anomalies: ${data.stats.anomalies}`, 'info');
+                        
+                        if (data.stats.vulnerabilities > 0) {
+                            addLogEntry(`Potential vulnerabilities: ${data.stats.vulnerabilities}`, 'warning');
+                            addLogEntry('Security vulnerabilities detected! Check the Dashboard for details.', 'error');
+                        }
+                    }
+                })
+                .catch(error => {
+                    addLogEntry(`Error running test: ${error.message}`, 'error');
+                    console.error('Test error:', error);
+                })
+                .finally(() => {
+                    runTestBtn.disabled = false;
+                    generateTestBtn.disabled = false;
+                });
+            });
+            
+            // Start test from modal
+            modalTestBtn.addEventListener('click', function() {
+                const deviceAddress = this.getAttribute('data-device-address');
+                targetDeviceSelect.value = deviceAddress;
+                deviceDetailModal.hide();
+                
+                // Scroll to test form section
+                document.getElementById('testForm').scrollIntoView({ behavior: 'smooth' });
+            });
+            
+            // Clear log button
+            clearLogBtn.addEventListener('click', function() {
+                logArea.innerHTML = '';
+                addLogEntry('Log cleared.', 'info');
+            });
+        });
+    </script>
+</body>
+</html>

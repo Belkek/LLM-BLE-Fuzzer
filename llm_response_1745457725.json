@@ -1,0 +1,37 @@
+{
+    "test_cases": [
+        {
+            "id": "TC-001",
+            "name": "State Transition Test",
+            "description": "Tests improper state transitions during connection",
+            "vulnerability_category": "state-transition",
+            "service_uuid": "1800",
+            "characteristic_uuid": "2A00",
+            "payload": "0x0102",
+            "protocol_state": "connecting",
+            "edge_case_type": "boundary-value"
+        },
+        {
+            "id": "TC-002",
+            "name": "Malformed Packet Test",
+            "description": "Tests handling of malformed packets",
+            "vulnerability_category": "malformed-packet",
+            "service_uuid": "1801",
+            "characteristic_uuid": "2A05",
+            "payload": "0xFFFF",
+            "protocol_state": "connected",
+            "edge_case_type": "invalid-input"
+        },
+        {
+            "id": "TC-003",
+            "name": "Authentication Test",
+            "description": "Tests weaknesses in authentication process",
+            "vulnerability_category": "authentication",
+            "service_uuid": "1800",
+            "characteristic_uuid": "2A01",
+            "payload": "0x0000",
+            "protocol_state": "pairing",
+            "edge_case_type": "permission-bypass"
+        }
+    ]
+}

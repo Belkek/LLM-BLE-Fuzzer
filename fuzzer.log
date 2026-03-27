@@ -1,0 +1,1497 @@
+2025-04-24 06:06:09,846 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 06:06:09,847 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 06:06:09,856 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 06:06:09,857 - __main__ - INFO - API key: Valid key provided
+2025-04-24 06:06:10,995 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 06:06:10,995 - __main__ - INFO - LLM integration enabled
+2025-04-24 06:06:10,996 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 06:06:10,997 - __main__ - INFO - Fuzzer initialized
+2025-04-24 06:06:10,997 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 06:06:11,391 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.98.0.3:5000
+2025-04-24 06:06:11,391 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-24 06:06:11,413 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 06:06:13,850 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 06:06:13,850 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 06:06:13,861 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 06:06:13,861 - __main__ - INFO - API key: Valid key provided
+2025-04-24 06:06:14,017 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 06:06:14,017 - __main__ - INFO - LLM integration enabled
+2025-04-24 06:06:14,018 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 06:06:14,018 - __main__ - INFO - Fuzzer initialized
+2025-04-24 06:06:14,019 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 06:06:14,058 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 06:06:14,087 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 06:06:33,412 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 06:06:33] "GET / HTTP/1.1" 200 -
+2025-04-24 06:06:41,640 - __main__ - INFO - Starting BLE scan with timeout: 10s
+2025-04-24 06:06:41,643 - src.ble.ble_interface - INFO - Starting BLE scan (timeout: 10s)
+2025-04-24 06:06:49,184 - src.ble.ble_interface - INFO - Found devices: FriendlyName : JBL Go 3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : Belbelky Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Microsoft Streaming Service Proxy
+DeviceID     : SW\{96E080C7-143C-11D1-B40F-00A0C9223196}\{3C0D501A-140B-11D1-B40F-00A0C9223196}
+
+FriendlyName : Microsoft Bluetooth Enumerator
+DeviceID     : BTH\MS_BTHBRB\7&2B18899E&0&1
+
+FriendlyName : Generic Access Profile
+DeviceID     : BTHLEDEVICE\{00001800-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0001
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{00010000-0000-1000-8000-011F2000046D}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0043
+
+FriendlyName : 55" Crystal UHD Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : Bose SLIII Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+
+FriendlyName : Bluetooth Device (RFCOMM Protocol TDI)
+DeviceID     : BTH\MS_RFCOMM\7&2B18899E&0&0
+
+FriendlyName : Libratone BIRD A4A4 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Speakers (Belbelky)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{48991338-A5BC-4DC9-94C1-7ECD03BE5401}
+
+FriendlyName : Realtek(R) Audio
+DeviceID     : HDAUDIO\FUNC_01&VEN_10EC&DEV_0294&SUBSYS_10431E11&REV_1000\5&79444CB&0&0001
+
+FriendlyName : STANMORE II
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Dorm speaker Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Belbelky
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Bose SLIII
+DeviceID     : BTHENUM\DEV_08DF1F4F433A\8&E635950&2&BLUETOOTHDEVICE_08DF1F4F433A
+
+FriendlyName : Dorm speaker
+DeviceID     : BTHENUM\DEV_20DFB904639D\8&E635950&2&BLUETOOTHDEVICE_20DFB904639D
+
+FriendlyName : JBL Go 3
+DeviceID     : BTHENUM\DEV_1028747D6299\8&E635950&2&BLUETOOTHDEVICE_1028747D6299
+
+FriendlyName : Service Discovery Service
+DeviceID     : BTHENUM\{00001000-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&000A
+
+FriendlyName : 55" Crystal UHD
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : Headset Microphone (Belbelky)
+DeviceID     : SWD\MMDEVAPI\{0.0.1.00000000}.{5DDD1A5E-486D-45A9-A1C0-A9D237C9D101}
+
+FriendlyName : Libratone BIRD A4A4
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Dylan's AirPods Pro Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Headset Audio Gateway Service
+DeviceID     : BTHENUM\{00001112-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : STANMORE II A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Libratone BIRD A4A4
+DeviceID     : BTHENUM\DEV_C467B577A4A4\8&E635950&2&BLUETOOTHDEVICE_C467B577A4A4
+
+FriendlyName : A3
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Dorm speaker
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&000C
+
+FriendlyName : STANMORE II Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_MA&BOSE_CORPORATION_MO&887612-0100_FW&4.3.30+G52D47A9_BC87FAB426F5\9&3B615215&0&001A
+
+FriendlyName : 55" Crystal UHD A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : JBL Go 3
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : A3 Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&2AFCB7A5&0&97
+
+FriendlyName : STANMORE II
+DeviceID     : BTHENUM\DEV_54B7E54E0776\8&E635950&2&BLUETOOTHDEVICE_54B7E54E0776
+
+FriendlyName : Belbelky Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{00000000-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&002E
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000180F-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0011
+
+FriendlyName : AMD High Definition Audio Device
+DeviceID     : HDAUDIO\FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1007\5&333FA126&0&0001
+
+FriendlyName : Libratone BIRD A4A4 A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Dylan's AirPods Pro
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Headset Earphone (Belbelky Hands-Free)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{564C62E4-BCE2-4C4A-A883-B05F1984BE2D}
+
+FriendlyName : RAPOO BleMouse
+DeviceID     : BTHLE\DEV_ED8E0E76E991\8&2518A2B8&0&ED8E0E76E991
+
+FriendlyName : Dylan's AirPods Pro Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&36450807&0&97
+
+FriendlyName : Belbelky
+DeviceID     : BTHLE\DEV_BC87FAB426F5\8&2518A2B8&0&BC87FAB426F5
+
+FriendlyName : NVIDIA High Definition Audio
+DeviceID     : HDAUDIO\FUNC_01&VEN_10DE&DEV_0099&SUBSYS_1043171F&REV_1001\5&248519A&0&0001
+
+FriendlyName : Bose SLIII
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+
+FriendlyName : 55" Crystal UHD Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : MX Master 3S M
+DeviceID     : BTHLE\DEV_D98B45147DED\8&2518A2B8&0&D98B45147DED
+
+FriendlyName : Generic Access Profile
+DeviceID     : BTHLEDEVICE\{00001800-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0001
+
+FriendlyName : Libratone BIRD A4A4 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_MA&BOSE_CORPORATION_MO&887612-0100_FW&4.3.30+G52D47A9_BC87FAB426F5\9&3B615215&0&0001
+
+FriendlyName : Speakers (Realtek(R) Audio)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{9E00A8D5-DC9F-45E5-A501-395D770F919A}
+
+FriendlyName : Intel(R) Wireless Bluetooth(R)
+DeviceID     : USB\VID_8087&PID_0029\6&3B5A67AA&0&4
+
+FriendlyName : Libratone BIRD A4A4 Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&2EFED46A&0&97
+
+FriendlyName : Microsoft Bluetooth LE Enumerator
+DeviceID     : BTH\MS_BTHLE\7&2B18899E&0&3
+
+FriendlyName : NVIDIA Virtual Audio Device (Wave Extensible) (WDM)
+DeviceID     : ROOT\UNNAMED_DEVICE\0000
+
+FriendlyName : 55" Crystal UHD Hands-Free HF Audio
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&1C90B6BA&0&97
+
+FriendlyName : Microphone Array (Realtek(R) Audio)
+DeviceID     : SWD\MMDEVAPI\{0.0.1.00000000}.{84E99603-04DD-4250-B400-5B824385AEA1}
+
+FriendlyName : A3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Dorm speaker Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Belbelky Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&1336DDB1&0&97
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000FD72-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0036
+
+FriendlyName : Dylan's AirPods Pro
+DeviceID     : BTHENUM\DEV_8C7AAA8A791B\8&E635950&2&BLUETOOTHDEVICE_8C7AAA8A791B
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&000E
+
+FriendlyName : A3
+DeviceID     : BTHENUM\DEV_8756664EBC2E\8&E635950&2&BLUETOOTHDEVICE_8756664EBC2E
+
+FriendlyName : A3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Belbelky
+DeviceID     : BTHENUM\DEV_BC87FAB426F5\8&E635950&2&BLUETOOTHDEVICE_BC87FAB426F5
+
+FriendlyName : JBL Go 3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0008
+
+FriendlyName : 55" Crystal UHD
+DeviceID     : BTHENUM\DEV_6C70CBE7FF75\8&E635950&2&BLUETOOTHDEVICE_6C70CBE7FF75
+
+FriendlyName : Dylan's AirPods Pro Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : STANMORE II Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000180F-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&001B
+
+FriendlyName : Bose SLIII Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+2025-04-24 06:06:49,192 - src.ble.ble_interface - INFO - Found 0 paired devices in Windows
+2025-04-24 06:06:53,046 - src.ble.ble_interface - INFO - WMI found these devices: ['Bluetooth Peripheral Device', 'JBL Go 3 Avrcp Transport', 'Belbelky Avrcp Transport', 'Microsoft Bluetooth Enumerator', 'Generic Access Profile', 'Bluetooth LE Generic Attribute Service', '55" Crystal UHD Avrcp Transport', 'Bose SLIII Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth Device (RFCOMM Protocol TDI)', 'Libratone BIRD A4A4 Avrcp Transport', 'Bluetooth Device (Personal Area Network)', 'Bluetooth Peripheral Device', 'Standard Modem over Bluetooth link', 'Bluetooth Peripheral Device', 'Dorm speaker Avrcp Transport', 'HID-compliant wireless radio controls', 'Bluetooth Peripheral Device', 'Bose SLIII', 'Dorm speaker', 'JBL Go 3', 'Bluetooth Low Energy GATT compliant HID device', 'Service Discovery Service', 'Generic Attribute Profile', 'Bluetooth Peripheral Device', "Dylan's AirPods Pro Avrcp Transport", 'Headset Audio Gateway Service', 'Bluetooth Peripheral Device', 'Libratone BIRD A4A4', 'Bluetooth Peripheral Device', 'Device Information Service', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM4)', 'ASUS Wireless Radio Control', "Dylan's AirPods Pro Hands-Free AG", 'STANMORE II Avrcp Transport', 'Device Information Service', 'STANMORE II', 'Belbelky Avrcp Transport', 'Bluetooth LE Generic Attribute Service', 'Bluetooth LE Generic Attribute Service', "Dylan's AirPods Pro", 'RAPOO BleMouse', 'Bluetooth Peripheral Device', 'Bluetooth Peripheral Device', 'Intelr PROSet/Wireless WiFi Software extension', "Dylan's AirPods Pro Hands-Free", 'Belbelky', '55" Crystal UHD Avrcp Transport', 'MX Master 3S M', 'Generic Access Profile', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM5)', 'Libratone BIRD A4A4 Avrcp Transport', 'Generic Attribute Profile', 'Intel(R) Wireless Bluetooth(R)', 'Microsoft Bluetooth LE Enumerator', 'Bluetooth Peripheral Device', 'Bluetooth', 'A3 Avrcp Transport', 'Dorm speaker Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bluetooth Low Energy GATT compliant HID device', "Dylan's AirPods Pro", 'Bluetooth Peripheral Device', 'Device Information Service', 'A3', 'A3 Avrcp Transport', 'Belbelky', 'JBL Go 3 Avrcp Transport', 'Generic Attribute Profile', '55" Crystal UHD', "Dylan's AirPods Pro Avrcp Transport", 'STANMORE II Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bose SLIII Avrcp Transport']
+2025-04-24 06:06:56,372 - src.ble.ble_interface - INFO - BTAGService is already running.
+2025-04-24 06:06:59,344 - src.ble.ble_interface - INFO - bthserv is already running.
+2025-04-24 06:07:02,159 - src.ble.ble_interface - WARNING - Service BthHFSrv not found or not accessible
+2025-04-24 06:07:02,492 - src.ble.ble_interface - INFO - Starting BleakScanner discovery...
+2025-04-24 06:07:12,549 - src.ble.ble_interface - INFO - Raw scan found 8 devices
+2025-04-24 06:07:12,550 - src.ble.ble_interface - INFO - Raw scan device: 11:21:FD:B3:05:D7 - IOTBT5D7
+2025-04-24 06:07:12,550 - src.ble.ble_interface - INFO - Raw scan device: 67:E6:66:05:9C:98 - None
+2025-04-24 06:07:12,550 - src.ble.ble_interface - INFO - Raw scan device: 00:BA:0A:22:22:B6 - Belbelky
+2025-04-24 06:07:12,552 - src.ble.ble_interface - INFO - Raw scan device: 7D:C3:8A:D2:5E:F8 - None
+2025-04-24 06:07:12,552 - src.ble.ble_interface - INFO - Raw scan device: E9:D6:7D:7F:11:9C - None
+2025-04-24 06:07:12,553 - src.ble.ble_interface - INFO - Raw scan device: BC:87:FA:B4:26:F5 - Belbelky
+2025-04-24 06:07:12,553 - src.ble.ble_interface - INFO - Raw scan device: D7:B6:40:B8:FA:20 - None
+2025-04-24 06:07:12,554 - src.ble.ble_interface - INFO - Raw scan device: 3C:5D:2A:2D:75:BB - None
+2025-04-24 06:07:12,555 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Avrcp Transport
+2025-04-24 06:07:12,555 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Hands-Free AG
+2025-04-24 06:07:12,556 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro
+2025-04-24 06:07:12,557 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Hands-Free
+2025-04-24 06:07:12,557 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro
+2025-04-24 06:07:12,557 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Avrcp Transport
+2025-04-24 06:07:12,558 - src.ble.ble_interface - INFO - AirPods detected in system but not in BLE scan - they may not be advertising
+2025-04-24 06:07:12,559 - src.ble.ble_interface - INFO - Scan completed. Found 0 paired devices out of 8 total
+2025-04-24 06:07:12,560 - src.ble.ble_interface - INFO - No devices found in BLE scan but AirPods detected - adding direct connection
+2025-04-24 06:07:16,359 - src.ble.ble_interface - INFO - WMI found these devices: ['Bluetooth Peripheral Device', 'JBL Go 3 Avrcp Transport', 'Belbelky Avrcp Transport', 'Microsoft Bluetooth Enumerator', 'Generic Access Profile', 'Bluetooth LE Generic Attribute Service', '55" Crystal UHD Avrcp Transport', 'Bose SLIII Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth Device (RFCOMM Protocol TDI)', 'Libratone BIRD A4A4 Avrcp Transport', 'Bluetooth Device (Personal Area Network)', 'Bluetooth Peripheral Device', 'Standard Modem over Bluetooth link', 'Bluetooth Peripheral Device', 'Dorm speaker Avrcp Transport', 'HID-compliant wireless radio controls', 'Bluetooth Peripheral Device', 'Bose SLIII', 'Dorm speaker', 'JBL Go 3', 'Bluetooth Low Energy GATT compliant HID device', 'Service Discovery Service', 'Generic Attribute Profile', 'Bluetooth Peripheral Device', "Dylan's AirPods Pro Avrcp Transport", 'Headset Audio Gateway Service', 'Bluetooth Peripheral Device', 'Libratone BIRD A4A4', 'Bluetooth Peripheral Device', 'Device Information Service', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM4)', 'ASUS Wireless Radio Control', "Dylan's AirPods Pro Hands-Free AG", 'STANMORE II Avrcp Transport', 'Device Information Service', 'STANMORE II', 'Belbelky Avrcp Transport', 'Bluetooth LE Generic Attribute Service', 'Bluetooth LE Generic Attribute Service', "Dylan's AirPods Pro", 'RAPOO BleMouse', 'Bluetooth Peripheral Device', 'Bluetooth Peripheral Device', 'Intelr PROSet/Wireless WiFi Software extension', "Dylan's AirPods Pro Hands-Free", 'Belbelky', '55" Crystal UHD Avrcp Transport', 'MX Master 3S M', 'Generic Access Profile', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM5)', 'Libratone BIRD A4A4 Avrcp Transport', 'Generic Attribute Profile', 'Intel(R) Wireless Bluetooth(R)', 'Microsoft Bluetooth LE Enumerator', 'Bluetooth Peripheral Device', 'Bluetooth', 'A3 Avrcp Transport', 'Dorm speaker Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bluetooth Low Energy GATT compliant HID device', "Dylan's AirPods Pro", 'Bluetooth Peripheral Device', 'Device Information Service', 'A3', 'A3 Avrcp Transport', 'Belbelky', 'JBL Go 3 Avrcp Transport', 'Generic Attribute Profile', '55" Crystal UHD', "Dylan's AirPods Pro Avrcp Transport", 'STANMORE II Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bose SLIII Avrcp Transport']
+2025-04-24 06:07:16,360 - src.ble.ble_interface - INFO - Found AirPods: Dylan's AirPods Pro
+2025-04-24 06:07:16,361 - __main__ - INFO - Scan completed: 1 devices found
+2025-04-24 06:07:16,363 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 06:07:16] "GET /api/scan HTTP/1.1" 200 -
+2025-04-24 06:08:39,933 - __main__ - INFO - Getting services for device AIRPODS-DIRECT-01
+2025-04-24 06:08:39,936 - src.ble.ble_interface - INFO - Returning mock services for AIRPODS-DIRECT-01
+2025-04-24 06:08:39,938 - __main__ - ERROR - Service query error: Can't instantiate abstract class BleakGATTCharacteristic with abstract methods add_descriptor, descriptors, get_descriptor, handle, properties, service_handle, service_uuid, uuid
+2025-04-24 06:08:39,939 - __main__ - ERROR - Service query error details:
+Traceback (most recent call last):
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\app.py", line 241, in get_services
+    services = asyncio.run(ble_interface.get_services(device_address))
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 647, in run_until_complete
+    return future.result()
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\src\ble\ble_interface.py", line 520, in get_services
+    mock_services = get_mock_services()
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\src\ble\mock_airpods.py", line 90, in get_mock_services
+    char = BleakGATTCharacteristic(
+TypeError: Can't instantiate abstract class BleakGATTCharacteristic with abstract methods add_descriptor, descriptors, get_descriptor, handle, properties, service_handle, service_uuid, uuid
+2025-04-24 06:08:39,951 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 06:08:39] "[35m[1mGET /services?address=AIRPODS-DIRECT-01 HTTP/1.1[0m" 500 -
+2025-04-24 06:09:44,935 - src.fuzzing.fuzzer_core - INFO - Generating test cases using LLM
+2025-04-24 06:09:44,973 - src.llm_engine.llm_core - INFO - Generating test cases with GPT-4
+2025-04-24 06:10:08,017 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-24 06:10:08,099 - src.llm_engine.llm_core - INFO - GPT-4 response received: 2438 chars
+2025-04-24 06:10:08,100 - src.llm_engine.llm_core - INFO - Generated 5 test cases
+2025-04-24 06:10:08,100 - src.fuzzing.fuzzer_core - INFO - Generated 5 test cases
+2025-04-24 06:10:08,102 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 06:10:08] "POST /generate_tests HTTP/1.1" 200 -
+2025-04-24 06:12:12,681 - __main__ - INFO - Received test request: device=AIRPODS-DIRECT-01, type=adaptiveTest, duration=60s, intensity=medium
+2025-04-24 06:12:12,682 - __main__ - INFO - Running test on device AIRPODS-DIRECT-01
+2025-04-24 06:12:12,684 - src.fuzzing.fuzzer_core - INFO - Running test adaptiveTest-1745446332 on AIRPODS-DIRECT-01
+2025-04-24 06:12:12,685 - src.fuzzing.fuzzer_core - INFO - Sending data to AIRPODS-DIRECT-01, service: 1800, char: 2A00
+2025-04-24 06:12:12,685 - src.ble.ble_interface - INFO - Sending command to AIRPODS-DIRECT-01, service: 1800, char: 2A00
+2025-04-24 06:12:12,686 - src.ble.ble_interface - INFO - Writing mock data: 00
+2025-04-24 06:12:12,686 - src.ble.mock_airpods - INFO - Mock write to 2A00: 00
+2025-04-24 06:12:12,687 - src.ble.ble_interface - INFO - Mock read response: 416972506f64732050726f
+2025-04-24 06:12:12,687 - src.llm_engine.llm_core - INFO - Analyzing device response with GPT-4 for test case: adaptiveTest-1745446332
+2025-04-24 06:12:12,711 - openai._base_client - INFO - Retrying request to /chat/completions in 0.775507 seconds
+2025-04-24 06:12:18,381 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-24 06:12:18,516 - src.llm_engine.llm_core - INFO - GPT-4 analysis received: 392 chars
+2025-04-24 06:12:18,516 - src.llm_engine.llm_core - INFO - Analysis result: normal, severity: low
+2025-04-24 06:12:18,519 - __main__ - INFO - Test completed successfully
+2025-04-24 06:12:18,520 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 06:12:18] "POST /run_test HTTP/1.1" 200 -
+2025-04-24 06:48:31,753 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 06:48:31,753 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 06:48:31,763 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 06:48:31,763 - __main__ - INFO - API key: Valid key provided
+2025-04-24 06:48:31,910 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 06:48:31,910 - __main__ - INFO - LLM integration enabled
+2025-04-24 06:48:31,911 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 06:48:31,911 - __main__ - INFO - Fuzzer initialized
+2025-04-24 06:48:31,911 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 06:48:31,976 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.98.0.3:5000
+2025-04-24 06:48:31,977 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-24 06:48:31,981 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 06:48:34,318 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 06:48:34,318 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 06:48:34,328 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 06:48:34,329 - __main__ - INFO - API key: Valid key provided
+2025-04-24 06:48:34,471 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 06:48:34,472 - __main__ - INFO - LLM integration enabled
+2025-04-24 06:48:34,473 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 06:48:34,473 - __main__ - INFO - Fuzzer initialized
+2025-04-24 06:48:34,473 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 06:48:34,507 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 06:48:34,540 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 06:49:14,169 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 06:49:14] "GET / HTTP/1.1" 200 -
+2025-04-24 06:49:20,074 - __main__ - INFO - Starting BLE scan with timeout: 10s
+2025-04-24 06:49:20,077 - src.ble.ble_interface - INFO - Starting BLE scan (timeout: 10s)
+2025-04-24 06:49:27,169 - src.ble.ble_interface - INFO - Found devices: FriendlyName : JBL Go 3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : Belbelky Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Microsoft Streaming Service Proxy
+DeviceID     : SW\{96E080C7-143C-11D1-B40F-00A0C9223196}\{3C0D501A-140B-11D1-B40F-00A0C9223196}
+
+FriendlyName : Microsoft Bluetooth Enumerator
+DeviceID     : BTH\MS_BTHBRB\7&2B18899E&0&1
+
+FriendlyName : Generic Access Profile
+DeviceID     : BTHLEDEVICE\{00001800-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0001
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{00010000-0000-1000-8000-011F2000046D}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0043
+
+FriendlyName : 55" Crystal UHD Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : Bose SLIII Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+
+FriendlyName : Bluetooth Device (RFCOMM Protocol TDI)
+DeviceID     : BTH\MS_RFCOMM\7&2B18899E&0&0
+
+FriendlyName : Libratone BIRD A4A4 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Speakers (Belbelky)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{48991338-A5BC-4DC9-94C1-7ECD03BE5401}
+
+FriendlyName : Realtek(R) Audio
+DeviceID     : HDAUDIO\FUNC_01&VEN_10EC&DEV_0294&SUBSYS_10431E11&REV_1000\5&79444CB&0&0001
+
+FriendlyName : STANMORE II
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Dorm speaker Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Belbelky
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Bose SLIII
+DeviceID     : BTHENUM\DEV_08DF1F4F433A\8&E635950&2&BLUETOOTHDEVICE_08DF1F4F433A
+
+FriendlyName : Dorm speaker
+DeviceID     : BTHENUM\DEV_20DFB904639D\8&E635950&2&BLUETOOTHDEVICE_20DFB904639D
+
+FriendlyName : JBL Go 3
+DeviceID     : BTHENUM\DEV_1028747D6299\8&E635950&2&BLUETOOTHDEVICE_1028747D6299
+
+FriendlyName : Service Discovery Service
+DeviceID     : BTHENUM\{00001000-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&000A
+
+FriendlyName : 55" Crystal UHD
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : Headset Microphone (Belbelky)
+DeviceID     : SWD\MMDEVAPI\{0.0.1.00000000}.{5DDD1A5E-486D-45A9-A1C0-A9D237C9D101}
+
+FriendlyName : Libratone BIRD A4A4
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Dylan's AirPods Pro Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Headset Audio Gateway Service
+DeviceID     : BTHENUM\{00001112-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : STANMORE II A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Libratone BIRD A4A4
+DeviceID     : BTHENUM\DEV_C467B577A4A4\8&E635950&2&BLUETOOTHDEVICE_C467B577A4A4
+
+FriendlyName : A3
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Dorm speaker
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&000C
+
+FriendlyName : STANMORE II Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_MA&BOSE_CORPORATION_MO&887612-0100_FW&4.3.30+G52D47A9_BC87FAB426F5\9&3B615215&0&001A
+
+FriendlyName : 55" Crystal UHD A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : JBL Go 3
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : A3 Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&2AFCB7A5&0&97
+
+FriendlyName : STANMORE II
+DeviceID     : BTHENUM\DEV_54B7E54E0776\8&E635950&2&BLUETOOTHDEVICE_54B7E54E0776
+
+FriendlyName : Belbelky Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{00000000-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&002E
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000180F-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0011
+
+FriendlyName : AMD High Definition Audio Device
+DeviceID     : HDAUDIO\FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1007\5&333FA126&0&0001
+
+FriendlyName : Libratone BIRD A4A4 A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Dylan's AirPods Pro
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Headset Earphone (Belbelky Hands-Free)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{564C62E4-BCE2-4C4A-A883-B05F1984BE2D}
+
+FriendlyName : RAPOO BleMouse
+DeviceID     : BTHLE\DEV_ED8E0E76E991\8&2518A2B8&0&ED8E0E76E991
+
+FriendlyName : Dylan's AirPods Pro Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&36450807&0&97
+
+FriendlyName : Belbelky
+DeviceID     : BTHLE\DEV_BC87FAB426F5\8&2518A2B8&0&BC87FAB426F5
+
+FriendlyName : NVIDIA High Definition Audio
+DeviceID     : HDAUDIO\FUNC_01&VEN_10DE&DEV_0099&SUBSYS_1043171F&REV_1001\5&248519A&0&0001
+
+FriendlyName : Bose SLIII
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+
+FriendlyName : 55" Crystal UHD Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : MX Master 3S M
+DeviceID     : BTHLE\DEV_D98B45147DED\8&2518A2B8&0&D98B45147DED
+
+FriendlyName : Generic Access Profile
+DeviceID     : BTHLEDEVICE\{00001800-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0001
+
+FriendlyName : Libratone BIRD A4A4 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_MA&BOSE_CORPORATION_MO&887612-0100_FW&4.3.30+G52D47A9_BC87FAB426F5\9&3B615215&0&0001
+
+FriendlyName : Speakers (Realtek(R) Audio)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{9E00A8D5-DC9F-45E5-A501-395D770F919A}
+
+FriendlyName : Intel(R) Wireless Bluetooth(R)
+DeviceID     : USB\VID_8087&PID_0029\6&3B5A67AA&0&4
+
+FriendlyName : Libratone BIRD A4A4 Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&2EFED46A&0&97
+
+FriendlyName : Microsoft Bluetooth LE Enumerator
+DeviceID     : BTH\MS_BTHLE\7&2B18899E&0&3
+
+FriendlyName : NVIDIA Virtual Audio Device (Wave Extensible) (WDM)
+DeviceID     : ROOT\UNNAMED_DEVICE\0000
+
+FriendlyName : 55" Crystal UHD Hands-Free HF Audio
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&1C90B6BA&0&97
+
+FriendlyName : Microphone Array (Realtek(R) Audio)
+DeviceID     : SWD\MMDEVAPI\{0.0.1.00000000}.{84E99603-04DD-4250-B400-5B824385AEA1}
+
+FriendlyName : A3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Dorm speaker Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Belbelky Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&1336DDB1&0&97
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000FD72-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0036
+
+FriendlyName : Dylan's AirPods Pro
+DeviceID     : BTHENUM\DEV_8C7AAA8A791B\8&E635950&2&BLUETOOTHDEVICE_8C7AAA8A791B
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&000E
+
+FriendlyName : A3
+DeviceID     : BTHENUM\DEV_8756664EBC2E\8&E635950&2&BLUETOOTHDEVICE_8756664EBC2E
+
+FriendlyName : A3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Belbelky
+DeviceID     : BTHENUM\DEV_BC87FAB426F5\8&E635950&2&BLUETOOTHDEVICE_BC87FAB426F5
+
+FriendlyName : JBL Go 3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0008
+
+FriendlyName : 55" Crystal UHD
+DeviceID     : BTHENUM\DEV_6C70CBE7FF75\8&E635950&2&BLUETOOTHDEVICE_6C70CBE7FF75
+
+FriendlyName : Dylan's AirPods Pro Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : STANMORE II Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000180F-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&001B
+
+FriendlyName : Bose SLIII Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+2025-04-24 06:49:27,175 - src.ble.ble_interface - INFO - Found 0 paired devices in Windows
+2025-04-24 06:49:30,973 - src.ble.ble_interface - INFO - WMI found these devices: ['Bluetooth Peripheral Device', 'JBL Go 3 Avrcp Transport', 'Belbelky Avrcp Transport', 'Microsoft Bluetooth Enumerator', 'Generic Access Profile', 'Bluetooth LE Generic Attribute Service', '55" Crystal UHD Avrcp Transport', 'Bose SLIII Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth Device (RFCOMM Protocol TDI)', 'Libratone BIRD A4A4 Avrcp Transport', 'Bluetooth Device (Personal Area Network)', 'Bluetooth Peripheral Device', 'Standard Modem over Bluetooth link', 'Bluetooth Peripheral Device', 'Dorm speaker Avrcp Transport', 'HID-compliant wireless radio controls', 'Bluetooth Peripheral Device', 'Bose SLIII', 'Dorm speaker', 'JBL Go 3', 'Bluetooth Low Energy GATT compliant HID device', 'Service Discovery Service', 'Generic Attribute Profile', 'Bluetooth Peripheral Device', "Dylan's AirPods Pro Avrcp Transport", 'Headset Audio Gateway Service', 'Bluetooth Peripheral Device', 'Libratone BIRD A4A4', 'Bluetooth Peripheral Device', 'Device Information Service', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM4)', 'ASUS Wireless Radio Control', "Dylan's AirPods Pro Hands-Free AG", 'STANMORE II Avrcp Transport', 'Device Information Service', 'STANMORE II', 'Belbelky Avrcp Transport', 'Bluetooth LE Generic Attribute Service', 'Bluetooth LE Generic Attribute Service', "Dylan's AirPods Pro", 'RAPOO BleMouse', 'Bluetooth Peripheral Device', 'Bluetooth Peripheral Device', 'Intelr PROSet/Wireless WiFi Software extension', "Dylan's AirPods Pro Hands-Free", 'Belbelky', '55" Crystal UHD Avrcp Transport', 'MX Master 3S M', 'Generic Access Profile', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM5)', 'Libratone BIRD A4A4 Avrcp Transport', 'Generic Attribute Profile', 'Intel(R) Wireless Bluetooth(R)', 'Microsoft Bluetooth LE Enumerator', 'Bluetooth Peripheral Device', 'Bluetooth', 'A3 Avrcp Transport', 'Dorm speaker Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bluetooth Low Energy GATT compliant HID device', "Dylan's AirPods Pro", 'Bluetooth Peripheral Device', 'Device Information Service', 'A3', 'A3 Avrcp Transport', 'Belbelky', 'JBL Go 3 Avrcp Transport', 'Generic Attribute Profile', '55" Crystal UHD', "Dylan's AirPods Pro Avrcp Transport", 'STANMORE II Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bose SLIII Avrcp Transport']
+2025-04-24 06:49:34,160 - src.ble.ble_interface - INFO - BTAGService is already running.
+2025-04-24 06:49:37,194 - src.ble.ble_interface - INFO - bthserv is already running.
+2025-04-24 06:49:40,022 - src.ble.ble_interface - WARNING - Service BthHFSrv not found or not accessible
+2025-04-24 06:49:40,074 - src.ble.ble_interface - INFO - Starting BleakScanner discovery...
+2025-04-24 06:49:50,133 - src.ble.ble_interface - INFO - Raw scan found 7 devices
+2025-04-24 06:49:50,134 - src.ble.ble_interface - INFO - Raw scan device: 1E:F3:0C:63:57:3C - Belbelky
+2025-04-24 06:49:50,134 - src.ble.ble_interface - INFO - Raw scan device: BC:87:FA:B4:26:F5 - Belbelky
+2025-04-24 06:49:50,134 - src.ble.ble_interface - INFO - Raw scan device: 58:64:0D:EC:3C:B0 - None
+2025-04-24 06:49:50,135 - src.ble.ble_interface - INFO - Raw scan device: 11:21:FD:B3:05:D7 - IOTBT5D7
+2025-04-24 06:49:50,136 - src.ble.ble_interface - INFO - Raw scan device: 4B:F6:68:43:89:7E - None
+2025-04-24 06:49:50,136 - src.ble.ble_interface - INFO - Raw scan device: DC:23:4F:82:C1:C7 - None
+2025-04-24 06:49:50,136 - src.ble.ble_interface - INFO - Raw scan device: 3C:5D:2A:2D:75:BB - None
+2025-04-24 06:49:50,136 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Avrcp Transport
+2025-04-24 06:49:50,137 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Hands-Free AG
+2025-04-24 06:49:50,137 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro
+2025-04-24 06:49:50,138 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Hands-Free
+2025-04-24 06:49:50,138 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro
+2025-04-24 06:49:50,138 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Avrcp Transport
+2025-04-24 06:49:50,139 - src.ble.ble_interface - INFO - AirPods detected in system but not in BLE scan - they may not be advertising
+2025-04-24 06:49:50,139 - src.ble.ble_interface - INFO - Scan completed. Found 0 paired devices out of 7 total
+2025-04-24 06:49:50,140 - src.ble.ble_interface - INFO - No devices found in BLE scan but AirPods detected - adding direct connection
+2025-04-24 06:49:54,057 - src.ble.ble_interface - INFO - WMI found these devices: ['Bluetooth Peripheral Device', 'JBL Go 3 Avrcp Transport', 'Belbelky Avrcp Transport', 'Microsoft Bluetooth Enumerator', 'Generic Access Profile', 'Bluetooth LE Generic Attribute Service', '55" Crystal UHD Avrcp Transport', 'Bose SLIII Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth Device (RFCOMM Protocol TDI)', 'Libratone BIRD A4A4 Avrcp Transport', 'Bluetooth Device (Personal Area Network)', 'Bluetooth Peripheral Device', 'Standard Modem over Bluetooth link', 'Bluetooth Peripheral Device', 'Dorm speaker Avrcp Transport', 'HID-compliant wireless radio controls', 'Bluetooth Peripheral Device', 'Bose SLIII', 'Dorm speaker', 'JBL Go 3', 'Bluetooth Low Energy GATT compliant HID device', 'Service Discovery Service', 'Generic Attribute Profile', 'Bluetooth Peripheral Device', "Dylan's AirPods Pro Avrcp Transport", 'Headset Audio Gateway Service', 'Bluetooth Peripheral Device', 'Libratone BIRD A4A4', 'Bluetooth Peripheral Device', 'Device Information Service', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM4)', 'ASUS Wireless Radio Control', "Dylan's AirPods Pro Hands-Free AG", 'STANMORE II Avrcp Transport', 'Device Information Service', 'STANMORE II', 'Belbelky Avrcp Transport', 'Bluetooth LE Generic Attribute Service', 'Bluetooth LE Generic Attribute Service', "Dylan's AirPods Pro", 'RAPOO BleMouse', 'Bluetooth Peripheral Device', 'Bluetooth Peripheral Device', 'Intelr PROSet/Wireless WiFi Software extension', "Dylan's AirPods Pro Hands-Free", 'Belbelky', '55" Crystal UHD Avrcp Transport', 'MX Master 3S M', 'Generic Access Profile', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM5)', 'Libratone BIRD A4A4 Avrcp Transport', 'Generic Attribute Profile', 'Intel(R) Wireless Bluetooth(R)', 'Microsoft Bluetooth LE Enumerator', 'Bluetooth Peripheral Device', 'Bluetooth', 'A3 Avrcp Transport', 'Dorm speaker Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bluetooth Low Energy GATT compliant HID device', "Dylan's AirPods Pro", 'Bluetooth Peripheral Device', 'Device Information Service', 'A3', 'A3 Avrcp Transport', 'Belbelky', 'JBL Go 3 Avrcp Transport', 'Generic Attribute Profile', '55" Crystal UHD', "Dylan's AirPods Pro Avrcp Transport", 'STANMORE II Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bose SLIII Avrcp Transport']
+2025-04-24 06:49:54,058 - src.ble.ble_interface - INFO - Found AirPods: Dylan's AirPods Pro
+2025-04-24 06:49:54,060 - __main__ - INFO - Scan completed: 1 devices found
+2025-04-24 06:49:54,061 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 06:49:54] "GET /api/scan HTTP/1.1" 200 -
+2025-04-24 06:50:34,829 - __main__ - INFO - Getting services for device AIRPODS-DIRECT-01
+2025-04-24 06:50:34,832 - src.ble.ble_interface - INFO - Returning mock services for AIRPODS-DIRECT-01
+2025-04-24 06:50:34,833 - __main__ - ERROR - Service query error: Can't instantiate abstract class BleakGATTCharacteristic with abstract methods add_descriptor, descriptors, get_descriptor, handle, properties, service_handle, service_uuid, uuid
+2025-04-24 06:50:34,834 - __main__ - ERROR - Service query error details:
+Traceback (most recent call last):
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\app.py", line 241, in get_services
+    services = asyncio.run(ble_interface.get_services(device_address))
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 647, in run_until_complete
+    return future.result()
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\src\ble\ble_interface.py", line 520, in get_services
+    mock_services = get_mock_services()
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\src\ble\mock_airpods.py", line 90, in get_mock_services
+    char = BleakGATTCharacteristic(
+TypeError: Can't instantiate abstract class BleakGATTCharacteristic with abstract methods add_descriptor, descriptors, get_descriptor, handle, properties, service_handle, service_uuid, uuid
+2025-04-24 06:50:34,845 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 06:50:34] "[35m[1mGET /services?address=AIRPODS-DIRECT-01 HTTP/1.1[0m" 500 -
+2025-04-24 06:50:41,626 - src.fuzzing.fuzzer_core - INFO - Generating test cases using LLM
+2025-04-24 06:50:41,675 - src.llm_engine.llm_core - INFO - Generating test cases with GPT-4
+2025-04-24 06:51:39,469 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-24 06:51:39,665 - src.llm_engine.llm_core - INFO - GPT-4 response received: 6080 chars
+2025-04-24 06:51:39,666 - src.llm_engine.llm_core - ERROR - Failed to parse GPT-4 response: 
+{
+    "test_cases": [
+        {
+            "id": "TC01",
+            "name": "Fuzzing Device Name"...
+2025-04-24 06:51:39,666 - src.llm_engine.llm_core - INFO - Returning default test cases
+2025-04-24 06:51:39,667 - src.fuzzing.fuzzer_core - INFO - Generated 2 test cases
+2025-04-24 06:51:39,671 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 06:51:39] "POST /generate_tests HTTP/1.1" 200 -
+2025-04-24 07:06:43,985 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\llm_engine\\llm_core.py', reloading
+2025-04-24 07:06:44,243 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 07:06:46,783 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 07:06:46,785 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 07:06:46,795 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 07:06:46,795 - __main__ - INFO - API key: Valid key provided
+2025-04-24 07:06:46,943 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 07:06:46,943 - __main__ - INFO - LLM integration enabled
+2025-04-24 07:06:46,943 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 07:06:46,944 - __main__ - INFO - Fuzzer initialized
+2025-04-24 07:06:46,945 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 07:06:46,981 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 07:06:47,006 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 07:10:47,188 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\fuzzing\\fuzzer_core.py', reloading
+2025-04-24 07:10:47,446 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 07:10:49,864 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 07:10:49,864 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 07:10:49,874 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 07:10:49,874 - __main__ - INFO - API key: Valid key provided
+2025-04-24 07:10:50,026 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 07:10:50,027 - __main__ - INFO - LLM integration enabled
+2025-04-24 07:10:50,027 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 07:10:50,027 - __main__ - INFO - Fuzzer initialized
+2025-04-24 07:10:50,027 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 07:10:50,062 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 07:10:50,088 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 07:13:41,839 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\fuzzing\\fuzzer_core.py', reloading
+2025-04-24 07:13:42,099 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 07:13:44,536 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 07:13:44,537 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 07:13:44,546 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 07:13:44,547 - __main__ - INFO - API key: Valid key provided
+2025-04-24 07:13:44,682 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 07:13:44,683 - __main__ - INFO - LLM integration enabled
+2025-04-24 07:13:44,684 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 07:13:44,684 - __main__ - INFO - Fuzzer initialized
+2025-04-24 07:13:44,684 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 07:13:44,717 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 07:13:44,741 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 07:14:44,445 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\fuzzing\\fuzzer_core.py', reloading
+2025-04-24 07:14:44,710 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 07:14:47,188 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 07:14:47,189 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 07:14:47,199 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 07:14:47,200 - __main__ - INFO - API key: Valid key provided
+2025-04-24 07:14:47,359 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 07:14:47,360 - __main__ - INFO - LLM integration enabled
+2025-04-24 07:14:47,360 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 07:14:47,361 - __main__ - INFO - Fuzzer initialized
+2025-04-24 07:14:47,361 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 07:14:47,401 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 07:14:47,425 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 07:15:04,575 - __main__ - INFO - Starting BLE scan with timeout: 10s
+2025-04-24 07:15:04,578 - src.ble.ble_interface - INFO - Starting BLE scan (timeout: 10s)
+2025-04-24 07:15:11,517 - src.ble.ble_interface - INFO - Found devices: FriendlyName : JBL Go 3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : Belbelky Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Microsoft Streaming Service Proxy
+DeviceID     : SW\{96E080C7-143C-11D1-B40F-00A0C9223196}\{3C0D501A-140B-11D1-B40F-00A0C9223196}
+
+FriendlyName : Microsoft Bluetooth Enumerator
+DeviceID     : BTH\MS_BTHBRB\7&2B18899E&0&1
+
+FriendlyName : Generic Access Profile
+DeviceID     : BTHLEDEVICE\{00001800-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0001
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{00010000-0000-1000-8000-011F2000046D}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0043
+
+FriendlyName : 55" Crystal UHD Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : Bose SLIII Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+
+FriendlyName : Bluetooth Device (RFCOMM Protocol TDI)
+DeviceID     : BTH\MS_RFCOMM\7&2B18899E&0&0
+
+FriendlyName : Libratone BIRD A4A4 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Speakers (Belbelky)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{48991338-A5BC-4DC9-94C1-7ECD03BE5401}
+
+FriendlyName : Realtek(R) Audio
+DeviceID     : HDAUDIO\FUNC_01&VEN_10EC&DEV_0294&SUBSYS_10431E11&REV_1000\5&79444CB&0&0001
+
+FriendlyName : STANMORE II
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Dorm speaker Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Belbelky
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Bose SLIII
+DeviceID     : BTHENUM\DEV_08DF1F4F433A\8&E635950&2&BLUETOOTHDEVICE_08DF1F4F433A
+
+FriendlyName : Dorm speaker
+DeviceID     : BTHENUM\DEV_20DFB904639D\8&E635950&2&BLUETOOTHDEVICE_20DFB904639D
+
+FriendlyName : JBL Go 3
+DeviceID     : BTHENUM\DEV_1028747D6299\8&E635950&2&BLUETOOTHDEVICE_1028747D6299
+
+FriendlyName : Service Discovery Service
+DeviceID     : BTHENUM\{00001000-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&000A
+
+FriendlyName : 55" Crystal UHD
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : Headset Microphone (Belbelky)
+DeviceID     : SWD\MMDEVAPI\{0.0.1.00000000}.{5DDD1A5E-486D-45A9-A1C0-A9D237C9D101}
+
+FriendlyName : Libratone BIRD A4A4
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Dylan's AirPods Pro Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Headset Audio Gateway Service
+DeviceID     : BTHENUM\{00001112-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : STANMORE II A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Libratone BIRD A4A4
+DeviceID     : BTHENUM\DEV_C467B577A4A4\8&E635950&2&BLUETOOTHDEVICE_C467B577A4A4
+
+FriendlyName : A3
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Dorm speaker
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&000C
+
+FriendlyName : STANMORE II Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_MA&BOSE_CORPORATION_MO&887612-0100_FW&4.3.30+G52D47A9_BC87FAB426F5\9&3B615215&0&001A
+
+FriendlyName : 55" Crystal UHD A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : JBL Go 3
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : A3 Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&2AFCB7A5&0&97
+
+FriendlyName : STANMORE II
+DeviceID     : BTHENUM\DEV_54B7E54E0776\8&E635950&2&BLUETOOTHDEVICE_54B7E54E0776
+
+FriendlyName : Belbelky Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{00000000-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&002E
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000180F-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0011
+
+FriendlyName : AMD High Definition Audio Device
+DeviceID     : HDAUDIO\FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1007\5&333FA126&0&0001
+
+FriendlyName : Libratone BIRD A4A4 A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Dylan's AirPods Pro
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Headset Earphone (Belbelky Hands-Free)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{564C62E4-BCE2-4C4A-A883-B05F1984BE2D}
+
+FriendlyName : RAPOO BleMouse
+DeviceID     : BTHLE\DEV_ED8E0E76E991\8&2518A2B8&0&ED8E0E76E991
+
+FriendlyName : Dylan's AirPods Pro Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&36450807&0&97
+
+FriendlyName : Belbelky
+DeviceID     : BTHLE\DEV_BC87FAB426F5\8&2518A2B8&0&BC87FAB426F5
+
+FriendlyName : NVIDIA High Definition Audio
+DeviceID     : HDAUDIO\FUNC_01&VEN_10DE&DEV_0099&SUBSYS_1043171F&REV_1001\5&248519A&0&0001
+
+FriendlyName : Bose SLIII
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+
+FriendlyName : 55" Crystal UHD Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : MX Master 3S M
+DeviceID     : BTHLE\DEV_D98B45147DED\8&2518A2B8&0&D98B45147DED
+
+FriendlyName : Generic Access Profile
+DeviceID     : BTHLEDEVICE\{00001800-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0001
+
+FriendlyName : Libratone BIRD A4A4 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_MA&BOSE_CORPORATION_MO&887612-0100_FW&4.3.30+G52D47A9_BC87FAB426F5\9&3B615215&0&0001
+
+FriendlyName : Speakers (Realtek(R) Audio)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{9E00A8D5-DC9F-45E5-A501-395D770F919A}
+
+FriendlyName : Intel(R) Wireless Bluetooth(R)
+DeviceID     : USB\VID_8087&PID_0029\6&3B5A67AA&0&4
+
+FriendlyName : Libratone BIRD A4A4 Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&2EFED46A&0&97
+
+FriendlyName : Microsoft Bluetooth LE Enumerator
+DeviceID     : BTH\MS_BTHLE\7&2B18899E&0&3
+
+FriendlyName : NVIDIA Virtual Audio Device (Wave Extensible) (WDM)
+DeviceID     : ROOT\UNNAMED_DEVICE\0000
+
+FriendlyName : 55" Crystal UHD Hands-Free HF Audio
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&1C90B6BA&0&97
+
+FriendlyName : Microphone Array (Realtek(R) Audio)
+DeviceID     : SWD\MMDEVAPI\{0.0.1.00000000}.{84E99603-04DD-4250-B400-5B824385AEA1}
+
+FriendlyName : A3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Dorm speaker Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Belbelky Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&1336DDB1&0&97
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000FD72-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0036
+
+FriendlyName : Dylan's AirPods Pro
+DeviceID     : BTHENUM\DEV_8C7AAA8A791B\8&E635950&2&BLUETOOTHDEVICE_8C7AAA8A791B
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&000E
+
+FriendlyName : A3
+DeviceID     : BTHENUM\DEV_8756664EBC2E\8&E635950&2&BLUETOOTHDEVICE_8756664EBC2E
+
+FriendlyName : A3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Belbelky
+DeviceID     : BTHENUM\DEV_BC87FAB426F5\8&E635950&2&BLUETOOTHDEVICE_BC87FAB426F5
+
+FriendlyName : JBL Go 3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0008
+
+FriendlyName : 55" Crystal UHD
+DeviceID     : BTHENUM\DEV_6C70CBE7FF75\8&E635950&2&BLUETOOTHDEVICE_6C70CBE7FF75
+
+FriendlyName : Dylan's AirPods Pro Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : STANMORE II Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000180F-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&001B
+
+FriendlyName : Bose SLIII Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+2025-04-24 07:15:11,522 - src.ble.ble_interface - INFO - Found 0 paired devices in Windows
+2025-04-24 07:15:15,303 - src.ble.ble_interface - INFO - WMI found these devices: ['Bluetooth Peripheral Device', 'JBL Go 3 Avrcp Transport', 'Belbelky Avrcp Transport', 'Microsoft Bluetooth Enumerator', 'Generic Access Profile', 'Bluetooth LE Generic Attribute Service', '55" Crystal UHD Avrcp Transport', 'Bose SLIII Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth Device (RFCOMM Protocol TDI)', 'Libratone BIRD A4A4 Avrcp Transport', 'Bluetooth Device (Personal Area Network)', 'Bluetooth Peripheral Device', 'Standard Modem over Bluetooth link', 'Bluetooth Peripheral Device', 'Dorm speaker Avrcp Transport', 'HID-compliant wireless radio controls', 'Bluetooth Peripheral Device', 'Bose SLIII', 'Dorm speaker', 'JBL Go 3', 'Bluetooth Low Energy GATT compliant HID device', 'Service Discovery Service', 'Generic Attribute Profile', 'Bluetooth Peripheral Device', "Dylan's AirPods Pro Avrcp Transport", 'Headset Audio Gateway Service', 'Bluetooth Peripheral Device', 'Libratone BIRD A4A4', 'Bluetooth Peripheral Device', 'Device Information Service', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM4)', 'ASUS Wireless Radio Control', "Dylan's AirPods Pro Hands-Free AG", 'STANMORE II Avrcp Transport', 'Device Information Service', 'STANMORE II', 'Belbelky Avrcp Transport', 'Bluetooth LE Generic Attribute Service', 'Bluetooth LE Generic Attribute Service', "Dylan's AirPods Pro", 'RAPOO BleMouse', 'Bluetooth Peripheral Device', 'Bluetooth Peripheral Device', 'Intelr PROSet/Wireless WiFi Software extension', "Dylan's AirPods Pro Hands-Free", 'Belbelky', '55" Crystal UHD Avrcp Transport', 'MX Master 3S M', 'Generic Access Profile', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM5)', 'Libratone BIRD A4A4 Avrcp Transport', 'Generic Attribute Profile', 'Intel(R) Wireless Bluetooth(R)', 'Microsoft Bluetooth LE Enumerator', 'Bluetooth Peripheral Device', 'Bluetooth', 'A3 Avrcp Transport', 'Dorm speaker Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bluetooth Low Energy GATT compliant HID device', "Dylan's AirPods Pro", 'Bluetooth Peripheral Device', 'Device Information Service', 'A3', 'A3 Avrcp Transport', 'Belbelky', 'JBL Go 3 Avrcp Transport', 'Generic Attribute Profile', '55" Crystal UHD', "Dylan's AirPods Pro Avrcp Transport", 'STANMORE II Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bose SLIII Avrcp Transport']
+2025-04-24 07:15:18,510 - src.ble.ble_interface - INFO - BTAGService is already running.
+2025-04-24 07:15:21,557 - src.ble.ble_interface - INFO - bthserv is already running.
+2025-04-24 07:15:24,376 - src.ble.ble_interface - WARNING - Service BthHFSrv not found or not accessible
+2025-04-24 07:15:24,427 - src.ble.ble_interface - INFO - Starting BleakScanner discovery...
+2025-04-24 07:15:34,477 - src.ble.ble_interface - INFO - Raw scan found 7 devices
+2025-04-24 07:15:34,478 - src.ble.ble_interface - INFO - Raw scan device: 56:F4:45:14:46:B2 - None
+2025-04-24 07:15:34,478 - src.ble.ble_interface - INFO - Raw scan device: 7B:5D:BC:5E:73:6D - None
+2025-04-24 07:15:34,479 - src.ble.ble_interface - INFO - Raw scan device: 3C:5D:2A:2D:75:BB - None
+2025-04-24 07:15:34,480 - src.ble.ble_interface - INFO - Raw scan device: 14:9A:08:70:3F:7A - Belbelky
+2025-04-24 07:15:34,480 - src.ble.ble_interface - INFO - Raw scan device: BC:87:FA:B4:26:F5 - Belbelky
+2025-04-24 07:15:34,480 - src.ble.ble_interface - INFO - Raw scan device: 11:21:FD:B3:05:D7 - IOTBT5D7
+2025-04-24 07:15:34,481 - src.ble.ble_interface - INFO - Raw scan device: FE:45:6A:4C:13:9C - None
+2025-04-24 07:15:34,481 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Avrcp Transport
+2025-04-24 07:15:34,482 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Hands-Free AG
+2025-04-24 07:15:34,482 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro
+2025-04-24 07:15:34,482 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Hands-Free
+2025-04-24 07:15:34,483 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro
+2025-04-24 07:15:34,484 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Avrcp Transport
+2025-04-24 07:15:34,484 - src.ble.ble_interface - INFO - AirPods detected in system but not in BLE scan - they may not be advertising
+2025-04-24 07:15:34,484 - src.ble.ble_interface - INFO - Scan completed. Found 0 paired devices out of 7 total
+2025-04-24 07:15:34,485 - src.ble.ble_interface - INFO - No devices found in BLE scan but AirPods detected - adding direct connection
+2025-04-24 07:15:38,372 - src.ble.ble_interface - INFO - WMI found these devices: ['Bluetooth Peripheral Device', 'JBL Go 3 Avrcp Transport', 'Belbelky Avrcp Transport', 'Microsoft Bluetooth Enumerator', 'Generic Access Profile', 'Bluetooth LE Generic Attribute Service', '55" Crystal UHD Avrcp Transport', 'Bose SLIII Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth Device (RFCOMM Protocol TDI)', 'Libratone BIRD A4A4 Avrcp Transport', 'Bluetooth Device (Personal Area Network)', 'Bluetooth Peripheral Device', 'Standard Modem over Bluetooth link', 'Bluetooth Peripheral Device', 'Dorm speaker Avrcp Transport', 'HID-compliant wireless radio controls', 'Bluetooth Peripheral Device', 'Bose SLIII', 'Dorm speaker', 'JBL Go 3', 'Bluetooth Low Energy GATT compliant HID device', 'Service Discovery Service', 'Generic Attribute Profile', 'Bluetooth Peripheral Device', "Dylan's AirPods Pro Avrcp Transport", 'Headset Audio Gateway Service', 'Bluetooth Peripheral Device', 'Libratone BIRD A4A4', 'Bluetooth Peripheral Device', 'Device Information Service', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM4)', 'ASUS Wireless Radio Control', "Dylan's AirPods Pro Hands-Free AG", 'STANMORE II Avrcp Transport', 'Device Information Service', 'STANMORE II', 'Belbelky Avrcp Transport', 'Bluetooth LE Generic Attribute Service', 'Bluetooth LE Generic Attribute Service', "Dylan's AirPods Pro", 'RAPOO BleMouse', 'Bluetooth Peripheral Device', 'Bluetooth Peripheral Device', 'Intelr PROSet/Wireless WiFi Software extension', "Dylan's AirPods Pro Hands-Free", 'Belbelky', '55" Crystal UHD Avrcp Transport', 'MX Master 3S M', 'Generic Access Profile', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM5)', 'Libratone BIRD A4A4 Avrcp Transport', 'Generic Attribute Profile', 'Intel(R) Wireless Bluetooth(R)', 'Microsoft Bluetooth LE Enumerator', 'Bluetooth Peripheral Device', 'Bluetooth', 'A3 Avrcp Transport', 'Dorm speaker Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bluetooth Low Energy GATT compliant HID device', "Dylan's AirPods Pro", 'Bluetooth Peripheral Device', 'Device Information Service', 'A3', 'A3 Avrcp Transport', 'Belbelky', 'JBL Go 3 Avrcp Transport', 'Generic Attribute Profile', '55" Crystal UHD', "Dylan's AirPods Pro Avrcp Transport", 'STANMORE II Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bose SLIII Avrcp Transport']
+2025-04-24 07:15:38,373 - src.ble.ble_interface - INFO - Found AirPods: Dylan's AirPods Pro
+2025-04-24 07:15:38,374 - __main__ - INFO - Scan completed: 1 devices found
+2025-04-24 07:15:38,376 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 07:15:38] "GET /api/scan HTTP/1.1" 200 -
+2025-04-24 07:15:41,638 - __main__ - INFO - Getting services for device AIRPODS-DIRECT-01
+2025-04-24 07:15:41,641 - src.ble.ble_interface - INFO - Returning mock services for AIRPODS-DIRECT-01
+2025-04-24 07:15:41,642 - __main__ - ERROR - Service query error: Can't instantiate abstract class BleakGATTCharacteristic with abstract methods add_descriptor, descriptors, get_descriptor, handle, properties, service_handle, service_uuid, uuid
+2025-04-24 07:15:41,643 - __main__ - ERROR - Service query error details:
+Traceback (most recent call last):
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\app.py", line 241, in get_services
+    services = asyncio.run(ble_interface.get_services(device_address))
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 647, in run_until_complete
+    return future.result()
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\src\ble\ble_interface.py", line 520, in get_services
+    mock_services = get_mock_services()
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\src\ble\mock_airpods.py", line 90, in get_mock_services
+    char = BleakGATTCharacteristic(
+TypeError: Can't instantiate abstract class BleakGATTCharacteristic with abstract methods add_descriptor, descriptors, get_descriptor, handle, properties, service_handle, service_uuid, uuid
+2025-04-24 07:15:41,650 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 07:15:41] "[35m[1mGET /services?address=AIRPODS-DIRECT-01 HTTP/1.1[0m" 500 -
+2025-04-24 07:15:46,602 - src.fuzzing.fuzzer_core - INFO - Generating test cases using LLM
+2025-04-24 07:15:46,655 - src.llm_engine.llm_core - INFO - Generating test cases with GPT-4
+2025-04-24 07:15:46,657 - __main__ - ERROR - Test generation error: Invalid format specifier
+2025-04-24 07:15:46,658 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 07:15:46] "[35m[1mPOST /generate_tests HTTP/1.1[0m" 500 -
+2025-04-24 07:16:00,076 - __main__ - INFO - Received test request: device=AIRPODS-DIRECT-01, type=adaptiveTest, duration=60s, intensity=medium
+2025-04-24 07:16:00,077 - __main__ - INFO - Running test on device AIRPODS-DIRECT-01
+2025-04-24 07:16:00,080 - src.fuzzing.fuzzer_core - INFO - Running test adaptiveTest-1745450160 on AIRPODS-DIRECT-01 - Category: unknown, State: unknown
+2025-04-24 07:16:00,080 - src.fuzzing.fuzzer_core - INFO - Sending data to AIRPODS-DIRECT-01, service: 1800, char: 2A00
+2025-04-24 07:16:00,081 - src.ble.ble_interface - INFO - Sending command to AIRPODS-DIRECT-01, service: 1800, char: 2A00
+2025-04-24 07:16:00,082 - src.ble.ble_interface - INFO - Writing mock data: 00
+2025-04-24 07:16:00,083 - src.ble.mock_airpods - INFO - Mock write to 2A00: 00
+2025-04-24 07:16:00,088 - src.ble.ble_interface - INFO - Mock read response: 416972506f64732050726f
+2025-04-24 07:16:00,089 - src.llm_engine.llm_core - INFO - Analyzing device response with GPT-4 for test case: adaptiveTest-1745450160
+2025-04-24 07:16:11,594 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-24 07:16:11,599 - src.llm_engine.llm_core - INFO - GPT-4 analysis received: 1184 chars
+2025-04-24 07:16:11,600 - src.llm_engine.llm_core - INFO - Successfully parsed analysis as JSON directly
+2025-04-24 07:16:11,601 - src.llm_engine.llm_core - INFO - Analysis result: normal, severity: low
+2025-04-24 07:16:11,603 - __main__ - INFO - Test completed successfully
+2025-04-24 07:16:11,604 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 07:16:11] "POST /run_test HTTP/1.1" 200 -
+2025-04-24 07:29:20,661 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\llm_engine\\llm_core.py', reloading
+2025-04-24 07:29:20,928 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 07:29:23,443 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 07:29:23,443 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 07:29:23,453 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 07:29:23,454 - __main__ - INFO - API key: Valid key provided
+2025-04-24 07:29:23,603 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 07:29:23,604 - __main__ - INFO - LLM integration enabled
+2025-04-24 07:29:23,605 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 07:29:23,605 - __main__ - INFO - Fuzzer initialized
+2025-04-24 07:29:23,605 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 07:29:23,643 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 07:29:23,668 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 07:29:44,425 - src.fuzzing.fuzzer_core - INFO - Generating test cases using LLM
+2025-04-24 07:29:44,460 - src.llm_engine.llm_core - INFO - Generating test cases with GPT-4
+2025-04-24 07:30:20,361 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-24 07:30:20,569 - src.llm_engine.llm_core - INFO - GPT-4 response received: 3784 chars
+2025-04-24 07:30:20,570 - src.llm_engine.llm_core - ERROR - Failed to parse GPT-4 response: Expecting ',' delimiter: line 52 column 25 (char 2630)
+2025-04-24 07:30:20,570 - src.llm_engine.llm_core - ERROR - Response sample: 
+{
+  "test_cases": [
+    {
+      "id": "TC01",
+      "name": "Unexpected State Transition Test",
+      "description": "This test forces unexpected transitions between advertising, connecting, and data exchange states.",
+      "vulnerability_category": "state-transition",
+      "service_uuid": "1800",
+      "characteristic_uuid": "2A04",
+      "payload": "0x02",
+      "secure_behavior": "Device maintains stable state without unexpected transitions.",
+      "vulnerable_behavior": "Device enters un...
+2025-04-24 07:30:20,580 - src.llm_engine.llm_core - ERROR - Full response logged to parse_error_log.txt
+2025-04-24 07:30:20,580 - src.llm_engine.llm_core - INFO - Returning default test cases
+2025-04-24 07:30:20,582 - src.fuzzing.fuzzer_core - INFO - Generated 2 test cases
+2025-04-24 07:30:20,588 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 07:30:20] "POST /generate_tests HTTP/1.1" 200 -
+2025-04-24 07:35:41,565 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\llm_engine\\llm_core.py', reloading
+2025-04-24 07:35:41,948 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 07:35:44,317 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 07:35:44,317 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 07:35:44,327 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 07:35:44,328 - __main__ - INFO - API key: Valid key provided
+2025-04-24 07:35:44,469 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 07:35:44,469 - __main__ - INFO - LLM integration enabled
+2025-04-24 07:35:44,469 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 07:35:44,471 - __main__ - INFO - Fuzzer initialized
+2025-04-24 07:35:44,471 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 07:35:44,505 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 07:35:44,529 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 07:36:38,566 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\llm_engine\\llm_core.py', reloading
+2025-04-24 07:36:38,865 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 07:36:41,187 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 07:36:41,187 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 07:36:41,197 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 07:36:41,197 - __main__ - INFO - API key: Valid key provided
+2025-04-24 07:36:41,332 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 07:36:41,333 - __main__ - INFO - LLM integration enabled
+2025-04-24 07:36:41,334 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 07:36:41,334 - __main__ - INFO - Fuzzer initialized
+2025-04-24 07:36:41,334 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 07:36:41,370 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 07:36:41,395 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 07:36:48,500 - src.fuzzing.fuzzer_core - INFO - Generating test cases using LLM
+2025-04-24 07:36:48,531 - src.llm_engine.llm_core - INFO - Generating test cases with GPT-4
+2025-04-24 07:37:01,974 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-24 07:37:01,978 - src.llm_engine.llm_core - INFO - GPT-4 response received: 1277 chars
+2025-04-24 07:37:01,981 - src.llm_engine.llm_core - INFO - Successfully parsed response directly
+2025-04-24 07:37:01,982 - src.llm_engine.llm_core - INFO - Generated 3 test cases
+2025-04-24 07:37:01,982 - src.fuzzing.fuzzer_core - INFO - Generated 3 test cases
+2025-04-24 07:37:01,986 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 07:37:01] "POST /generate_tests HTTP/1.1" 200 -
+2025-04-24 07:47:35,156 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\llm_engine\\llm_core.py', reloading
+2025-04-24 07:47:35,448 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 07:47:38,086 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 07:47:38,086 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 07:47:38,096 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 07:47:38,097 - __main__ - INFO - API key: Valid key provided
+2025-04-24 07:47:38,245 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 07:47:38,246 - __main__ - INFO - LLM integration enabled
+2025-04-24 07:47:38,246 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 07:47:38,246 - __main__ - INFO - Fuzzer initialized
+2025-04-24 07:47:38,246 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 07:47:38,286 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 07:47:38,315 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 07:50:35,151 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\llm_engine\\llm_core.py', reloading
+2025-04-24 07:50:35,416 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 07:50:37,913 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 07:50:37,913 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 07:50:37,923 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 07:50:37,923 - __main__ - INFO - API key: Valid key provided
+2025-04-24 07:50:38,056 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 07:50:38,057 - __main__ - INFO - LLM integration enabled
+2025-04-24 07:50:38,058 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 07:50:38,058 - __main__ - INFO - Fuzzer initialized
+2025-04-24 07:50:38,058 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 07:50:38,093 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 07:50:38,116 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 07:50:46,287 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\llm_engine\\llm_core.py', reloading
+2025-04-24 07:50:46,538 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 07:50:49,132 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 07:50:49,133 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 07:50:49,143 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 07:50:49,143 - __main__ - INFO - API key: Valid key provided
+2025-04-24 07:50:49,294 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 07:50:49,294 - __main__ - INFO - LLM integration enabled
+2025-04-24 07:50:49,295 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 07:50:49,296 - __main__ - INFO - Fuzzer initialized
+2025-04-24 07:50:49,296 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 07:50:49,330 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 07:50:49,356 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 07:51:04,571 - src.fuzzing.fuzzer_core - INFO - Generating test cases using LLM
+2025-04-24 07:51:04,606 - src.llm_engine.llm_core - INFO - Generating test cases with GPT-4
+2025-04-24 07:51:17,249 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-24 07:51:17,254 - src.llm_engine.llm_core - INFO - GPT-4 response received: 1272 chars
+2025-04-24 07:51:17,256 - src.llm_engine.llm_core - INFO - Successfully parsed response directly
+2025-04-24 07:51:17,257 - src.llm_engine.llm_core - INFO - Generated 3 test cases
+2025-04-24 07:51:17,257 - src.fuzzing.fuzzer_core - INFO - Generated 3 test cases
+2025-04-24 07:51:17,261 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 07:51:17] "POST /generate_tests HTTP/1.1" 200 -
+2025-04-24 08:06:11,523 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\llm_engine\\llm_core.py', reloading
+2025-04-24 08:06:11,856 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 08:06:14,429 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 08:06:14,430 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 08:06:14,442 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 08:06:14,442 - __main__ - INFO - API key: Valid key provided
+2025-04-24 08:06:14,593 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 08:06:14,593 - __main__ - INFO - LLM integration enabled
+2025-04-24 08:06:14,595 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 08:06:14,595 - __main__ - INFO - Fuzzer initialized
+2025-04-24 08:06:14,596 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 08:06:14,639 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 08:06:14,669 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 08:06:21,736 - src.fuzzing.fuzzer_core - INFO - Generating test cases using LLM
+2025-04-24 08:06:21,814 - src.llm_engine.llm_core - INFO - Generating test cases with GPT-4
+2025-04-24 08:06:21,816 - src.llm_engine.llm_core - ERROR - API call error: create() got an unexpected keyword argument 'store'
+2025-04-24 08:06:21,817 - src.llm_engine.llm_core - INFO - Returning default test cases
+2025-04-24 08:06:21,817 - src.fuzzing.fuzzer_core - INFO - Generated 2 test cases
+2025-04-24 08:06:21,820 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 08:06:21] "POST /generate_tests HTTP/1.1" 200 -
+2025-04-24 08:07:52,259 - werkzeug - INFO -  * Detected change in 'c:\\Users\\PERSONAL\\Downloads\\LLM_BLE_Fuzzer\\LLM_BLE_Fuzzer\\src\\llm_engine\\llm_core.py', reloading
+2025-04-24 08:07:52,701 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 08:07:55,308 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 08:07:55,309 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 08:07:55,319 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 08:07:55,319 - __main__ - INFO - API key: Valid key provided
+2025-04-24 08:07:55,447 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 08:07:55,447 - __main__ - INFO - LLM integration enabled
+2025-04-24 08:07:55,448 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 08:07:55,448 - __main__ - INFO - Fuzzer initialized
+2025-04-24 08:07:55,448 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 08:07:55,481 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 08:07:55,505 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 09:03:52,561 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 09:03:52,561 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 09:03:52,570 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 09:03:52,570 - __main__ - INFO - API key: Valid key provided
+2025-04-24 09:03:52,705 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 09:03:52,705 - __main__ - INFO - LLM integration enabled
+2025-04-24 09:03:52,705 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 09:03:52,705 - __main__ - INFO - Fuzzer initialized
+2025-04-24 09:03:52,705 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 09:03:52,772 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.2.0.2:5000
+2025-04-24 09:03:52,772 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-24 09:03:52,772 - werkzeug - INFO -  * Restarting with stat
+2025-04-24 09:03:55,271 - src.ble.ble_interface - INFO - BLE Interface initialized
+2025-04-24 09:03:55,271 - src.visualization.dashboard - INFO - Dashboard generator initialized
+2025-04-24 09:03:55,281 - __main__ - INFO - Attempting to initialize LLMProcessor with API key.
+2025-04-24 09:03:55,281 - __main__ - INFO - API key: Valid key provided
+2025-04-24 09:03:55,405 - src.llm_engine.llm_core - INFO - LLM Processor initialized with model: gpt-4 (JSON format support: False)
+2025-04-24 09:03:55,405 - __main__ - INFO - LLM integration enabled
+2025-04-24 09:03:55,405 - src.fuzzing.fuzzer_core - INFO - AdaptiveFuzzer initialized
+2025-04-24 09:03:55,405 - __main__ - INFO - Fuzzer initialized
+2025-04-24 09:03:55,405 - __main__ - INFO - Starting LLM-BLEFuzz application...
+2025-04-24 09:03:55,443 - werkzeug - WARNING -  * Debugger is active!
+2025-04-24 09:03:55,472 - werkzeug - INFO -  * Debugger PIN: 600-858-458
+2025-04-24 09:03:57,171 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 09:03:57] "GET / HTTP/1.1" 200 -
+2025-04-24 09:04:04,021 - __main__ - INFO - Starting BLE scan with timeout: 10s
+2025-04-24 09:04:04,023 - src.ble.ble_interface - INFO - Starting BLE scan (timeout: 10s)
+2025-04-24 09:04:11,155 - src.ble.ble_interface - INFO - Found devices: FriendlyName : JBL Go 3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : Belbelky Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Microsoft Streaming Service Proxy
+DeviceID     : SW\{96E080C7-143C-11D1-B40F-00A0C9223196}\{3C0D501A-140B-11D1-B40F-00A0C9223196}
+
+FriendlyName : Microsoft Bluetooth Enumerator
+DeviceID     : BTH\MS_BTHBRB\7&2B18899E&0&1
+
+FriendlyName : Generic Access Profile
+DeviceID     : BTHLEDEVICE\{00001800-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0001
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{00010000-0000-1000-8000-011F2000046D}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0043
+
+FriendlyName : 55" Crystal UHD Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : Bose SLIII Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+
+FriendlyName : Bluetooth Device (RFCOMM Protocol TDI)
+DeviceID     : BTH\MS_RFCOMM\7&2B18899E&0&0
+
+FriendlyName : Libratone BIRD A4A4 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Realtek(R) Audio
+DeviceID     : HDAUDIO\FUNC_01&VEN_10EC&DEV_0294&SUBSYS_10431E11&REV_1000\5&79444CB&0&0001
+
+FriendlyName : STANMORE II
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Dorm speaker Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Belbelky
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Bose SLIII
+DeviceID     : BTHENUM\DEV_08DF1F4F433A\8&E635950&2&BLUETOOTHDEVICE_08DF1F4F433A
+
+FriendlyName : 1 - Crestron (AMD High Definition Audio Device)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{F7DDD83A-D8E0-43AB-AE38-1C335C5A65F1}
+
+FriendlyName : Dorm speaker
+DeviceID     : BTHENUM\DEV_20DFB904639D\8&E635950&2&BLUETOOTHDEVICE_20DFB904639D
+
+FriendlyName : JBL Go 3
+DeviceID     : BTHENUM\DEV_1028747D6299\8&E635950&2&BLUETOOTHDEVICE_1028747D6299
+
+FriendlyName : Service Discovery Service
+DeviceID     : BTHENUM\{00001000-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&000A
+
+FriendlyName : 55" Crystal UHD
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : Libratone BIRD A4A4
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Dylan's AirPods Pro Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : Headset Audio Gateway Service
+DeviceID     : BTHENUM\{00001112-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : STANMORE II A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Libratone BIRD A4A4
+DeviceID     : BTHENUM\DEV_C467B577A4A4\8&E635950&2&BLUETOOTHDEVICE_C467B577A4A4
+
+FriendlyName : A3
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Dorm speaker
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&000C
+
+FriendlyName : STANMORE II Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_MA&BOSE_CORPORATION_MO&887612-0100_FW&4.3.30+G52D47A9_BC87FAB426F5\9&3B615215&0&001A
+
+FriendlyName : 55" Crystal UHD A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : JBL Go 3
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : A3 Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&2AFCB7A5&0&97
+
+FriendlyName : STANMORE II
+DeviceID     : BTHENUM\DEV_54B7E54E0776\8&E635950&2&BLUETOOTHDEVICE_54B7E54E0776
+
+FriendlyName : Belbelky Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001009E_PID&BC61\8&E635950&2&BC87FAB426F5_C00000000
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{00000000-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&002E
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000180F-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0011
+
+FriendlyName : AMD High Definition Audio Device
+DeviceID     : HDAUDIO\FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1007\5&333FA126&0&0001
+
+FriendlyName : Libratone BIRD A4A4 A2DP SNK
+DeviceID     : BTHENUM\{0000110A-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Dylan's AirPods Pro
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : RAPOO BleMouse
+DeviceID     : BTHLE\DEV_ED8E0E76E991\8&2518A2B8&0&ED8E0E76E991
+
+FriendlyName : Dylan's AirPods Pro Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&36450807&0&97
+
+FriendlyName : Belbelky
+DeviceID     : BTHLE\DEV_BC87FAB426F5\8&2518A2B8&0&BC87FAB426F5
+
+FriendlyName : NVIDIA High Definition Audio
+DeviceID     : HDAUDIO\FUNC_01&VEN_10DE&DEV_0099&SUBSYS_1043171F&REV_1001\5&248519A&0&0001
+
+FriendlyName : Bose SLIII
+DeviceID     : BTHENUM\{0000110B-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+
+FriendlyName : 55" Crystal UHD Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&000104E8_PID&8080\8&E635950&2&6C70CBE7FF75_C00000000
+
+FriendlyName : MX Master 3S M
+DeviceID     : BTHLE\DEV_D98B45147DED\8&2518A2B8&0&D98B45147DED
+
+FriendlyName : Generic Access Profile
+DeviceID     : BTHLEDEVICE\{00001800-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0001
+
+FriendlyName : Libratone BIRD A4A4 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&00010000_PID&0000\8&E635950&2&C467B577A4A4_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_MA&BOSE_CORPORATION_MO&887612-0100_FW&4.3.30+G52D47A9_BC87FAB426F5\9&3B615215&0&0001
+
+FriendlyName : Speakers (Realtek(R) Audio)
+DeviceID     : SWD\MMDEVAPI\{0.0.0.00000000}.{9E00A8D5-DC9F-45E5-A501-395D770F919A}
+
+FriendlyName : Intel(R) Wireless Bluetooth(R)
+DeviceID     : USB\VID_8087&PID_0029\6&3B5A67AA&0&4
+
+FriendlyName : Libratone BIRD A4A4 Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&2EFED46A&0&97
+
+FriendlyName : Microsoft Bluetooth LE Enumerator
+DeviceID     : BTH\MS_BTHLE\7&2B18899E&0&3
+
+FriendlyName : NVIDIA Virtual Audio Device (Wave Extensible) (WDM)
+DeviceID     : ROOT\UNNAMED_DEVICE\0000
+
+FriendlyName : 55" Crystal UHD Hands-Free HF Audio
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&1C90B6BA&0&97
+
+FriendlyName : Microphone Array (Realtek(R) Audio)
+DeviceID     : SWD\MMDEVAPI\{0.0.1.00000000}.{84E99603-04DD-4250-B400-5B824385AEA1}
+
+FriendlyName : A3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Dorm speaker Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001000F_PID&1200\8&E635950&2&20DFB904639D_C00000000
+
+FriendlyName : Belbelky Hands-Free
+DeviceID     : BTHHFENUM\BTHHFPAUDIO\9&1336DDB1&0&97
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000FD72-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&0036
+
+FriendlyName : Dylan's AirPods Pro
+DeviceID     : BTHENUM\DEV_8C7AAA8A791B\8&E635950&2&BLUETOOTHDEVICE_8C7AAA8A791B
+
+FriendlyName : Device Information Service
+DeviceID     : BTHLEDEVICE\{0000180A-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&000E
+
+FriendlyName : A3
+DeviceID     : BTHENUM\DEV_8756664EBC2E\8&E635950&2&BLUETOOTHDEVICE_8756664EBC2E
+
+FriendlyName : A3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&8756664EBC2E_C00000000
+
+FriendlyName : Belbelky
+DeviceID     : BTHENUM\DEV_BC87FAB426F5\8&E635950&2&BLUETOOTHDEVICE_BC87FAB426F5
+
+FriendlyName : JBL Go 3 Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&1028747D6299_C00000000
+
+FriendlyName : Generic Attribute Profile
+DeviceID     : BTHLEDEVICE\{00001801-0000-1000-8000-00805F9B34FB}_DEV_VID&021235_PID&AA22_REV&0001_ED8E0E76E991\9&2427597D&0&0008
+
+FriendlyName : 55" Crystal UHD
+DeviceID     : BTHENUM\DEV_6C70CBE7FF75\8&E635950&2&BLUETOOTHDEVICE_6C70CBE7FF75
+
+FriendlyName : Dylan's AirPods Pro Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_VID&0001004C_PID&200E\8&E635950&2&8C7AAA8A791B_C00000000
+
+FriendlyName : STANMORE II Avrcp Transport
+DeviceID     : BTHENUM\{0000110C-0000-1000-8000-00805F9B34FB}_VID&0001000A_PID&FFFF\8&E635950&2&54B7E54E0776_C00000000
+
+FriendlyName : Bluetooth LE Generic Attribute Service
+DeviceID     : BTHLEDEVICE\{0000180F-0000-1000-8000-00805F9B34FB}_DEV_VID&02046D_PID&B034_REV&0003_D98B45147DED\9&3B8EB116&0&001B
+
+FriendlyName : Bose SLIII Avrcp Transport
+DeviceID     : BTHENUM\{0000110E-0000-1000-8000-00805F9B34FB}_LOCALMFG&0002\8&E635950&2&08DF1F4F433A_C00000000
+2025-04-24 09:04:11,160 - src.ble.ble_interface - INFO - Found 0 paired devices in Windows
+2025-04-24 09:04:14,969 - src.ble.ble_interface - INFO - WMI found these devices: ['Bluetooth Peripheral Device', 'JBL Go 3 Avrcp Transport', 'Belbelky Avrcp Transport', 'Microsoft Bluetooth Enumerator', 'Generic Access Profile', 'Bluetooth LE Generic Attribute Service', '55" Crystal UHD Avrcp Transport', 'Bose SLIII Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth Device (RFCOMM Protocol TDI)', 'Libratone BIRD A4A4 Avrcp Transport', 'Bluetooth Device (Personal Area Network)', 'Bluetooth Peripheral Device', 'Standard Modem over Bluetooth link', 'Bluetooth Peripheral Device', 'Dorm speaker Avrcp Transport', 'HID-compliant wireless radio controls', 'Bluetooth Peripheral Device', 'Bose SLIII', 'Dorm speaker', 'JBL Go 3', 'Bluetooth Low Energy GATT compliant HID device', 'Service Discovery Service', 'Generic Attribute Profile', 'Bluetooth Peripheral Device', "Dylan's AirPods Pro Avrcp Transport", 'Headset Audio Gateway Service', 'Bluetooth Peripheral Device', 'Libratone BIRD A4A4', 'Bluetooth Peripheral Device', 'Device Information Service', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM4)', 'ASUS Wireless Radio Control', "Dylan's AirPods Pro Hands-Free AG", 'STANMORE II Avrcp Transport', 'Device Information Service', 'STANMORE II', 'Belbelky Avrcp Transport', 'Bluetooth LE Generic Attribute Service', 'Bluetooth LE Generic Attribute Service', "Dylan's AirPods Pro", 'RAPOO BleMouse', 'Bluetooth Peripheral Device', 'Bluetooth Peripheral Device', 'Intelr PROSet/Wireless WiFi Software extension', "Dylan's AirPods Pro Hands-Free", 'Belbelky', '55" Crystal UHD Avrcp Transport', 'MX Master 3S M', 'Generic Access Profile', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM5)', 'Libratone BIRD A4A4 Avrcp Transport', 'Generic Attribute Profile', 'Intel(R) Wireless Bluetooth(R)', 'Microsoft Bluetooth LE Enumerator', 'Bluetooth Peripheral Device', 'Bluetooth', 'A3 Avrcp Transport', 'Dorm speaker Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bluetooth Low Energy GATT compliant HID device', "Dylan's AirPods Pro", 'Bluetooth Peripheral Device', 'Device Information Service', 'A3', 'A3 Avrcp Transport', 'Belbelky', 'JBL Go 3 Avrcp Transport', 'Generic Attribute Profile', '55" Crystal UHD', "Dylan's AirPods Pro Avrcp Transport", 'STANMORE II Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bose SLIII Avrcp Transport']
+2025-04-24 09:04:18,236 - src.ble.ble_interface - INFO - BTAGService is already running.
+2025-04-24 09:04:21,232 - src.ble.ble_interface - INFO - bthserv is already running.
+2025-04-24 09:04:24,136 - src.ble.ble_interface - WARNING - Service BthHFSrv not found or not accessible
+2025-04-24 09:04:24,214 - src.ble.ble_interface - INFO - Starting BleakScanner discovery...
+2025-04-24 09:04:34,246 - src.ble.ble_interface - INFO - Raw scan found 58 devices
+2025-04-24 09:04:34,246 - src.ble.ble_interface - INFO - Raw scan device: 53:47:22:82:15:F0 - COMP_PQ604A
+2025-04-24 09:04:34,246 - src.ble.ble_interface - INFO - Raw scan device: D4:D2:95:70:07:62 - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 38:71:38:A9:C1:81 - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 23:A1:57:EF:98:68 - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 4F:7B:5C:D0:AE:E9 - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 5E:3D:54:A4:1D:8D - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 79:A2:DA:9A:F6:A3 - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 0B:77:69:25:D6:43 - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 25:79:DA:14:F9:F7 - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 6C:FA:91:0C:0D:44 - COMP_PQ604A
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 25:70:1C:93:E7:55 - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 28:CB:E8:50:38:3A - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 59:60:AB:A1:FA:F6 - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 6D:C9:A7:56:10:B9 - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 3C:A5:09:0A:EA:F6 - AST Bluetooth
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: F2:41:87:0B:66:6B - None
+2025-04-24 09:04:34,254 - src.ble.ble_interface - INFO - Raw scan device: 62:2D:C9:0D:98:F6 - None
+2025-04-24 09:04:34,263 - src.ble.ble_interface - INFO - Raw scan device: 54:86:10:3B:E5:9F - None
+2025-04-24 09:04:34,263 - src.ble.ble_interface - INFO - Raw scan device: 54:7A:61:9A:CA:F2 - None
+2025-04-24 09:04:34,263 - src.ble.ble_interface - INFO - Raw scan device: 10:E3:1A:10:75:75 - None
+2025-04-24 09:04:34,263 - src.ble.ble_interface - INFO - Raw scan device: 5D:12:94:B9:E0:06 - None
+2025-04-24 09:04:34,263 - src.ble.ble_interface - INFO - Raw scan device: 1F:46:45:F7:39:80 - None
+2025-04-24 09:04:34,263 - src.ble.ble_interface - INFO - Raw scan device: 6C:45:F2:64:2C:0B - None
+2025-04-24 09:04:34,267 - src.ble.ble_interface - INFO - Raw scan device: 72:3C:0B:8A:8F:3F - None
+2025-04-24 09:04:34,267 - src.ble.ble_interface - INFO - Raw scan device: 27:FF:A6:3D:3B:7E - None
+2025-04-24 09:04:34,267 - src.ble.ble_interface - INFO - Raw scan device: 6C:EF:2D:D0:C3:75 - None
+2025-04-24 09:04:34,269 - src.ble.ble_interface - INFO - Raw scan device: DB:05:70:2D:CA:C9 - None
+2025-04-24 09:04:34,269 - src.ble.ble_interface - INFO - Raw scan device: 58:B8:74:4E:2E:2F - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 1E:C9:91:F8:A6:6B - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 40:DA:87:2C:02:8A - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 42:85:6E:60:3F:59 - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 50:AE:BD:53:5A:70 - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 21:10:18:87:4E:F3 - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 1D:FF:7F:A2:74:6A - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 37:1E:2F:2C:9F:65 - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 33:4F:7F:17:CE:5C - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 18:1E:0B:9C:B9:97 - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 6A:55:AF:9F:75:49 - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 74:04:02:C2:D4:50 - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: E9:A3:18:DF:77:E8 - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 62:99:A0:E4:A6:A2 - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 4D:D9:45:A3:5B:F4 - None
+2025-04-24 09:04:34,270 - src.ble.ble_interface - INFO - Raw scan device: 3E:E5:BE:22:1F:FF - None
+2025-04-24 09:04:34,282 - src.ble.ble_interface - INFO - Raw scan device: 74:81:B8:FB:DE:40 - None
+2025-04-24 09:04:34,282 - src.ble.ble_interface - INFO - Raw scan device: 49:A6:8D:AB:AC:3F - None
+2025-04-24 09:04:34,282 - src.ble.ble_interface - INFO - Raw scan device: 29:C7:9A:C8:7F:8B - None
+2025-04-24 09:04:34,282 - src.ble.ble_interface - INFO - Raw scan device: C6:C0:A3:CC:70:7A - None
+2025-04-24 09:04:34,282 - src.ble.ble_interface - INFO - Raw scan device: CF:FA:28:E6:E8:22 - None
+2025-04-24 09:04:34,285 - src.ble.ble_interface - INFO - Raw scan device: 11:C1:46:73:59:02 - None
+2025-04-24 09:04:34,285 - src.ble.ble_interface - INFO - Raw scan device: 55:5B:20:F8:C4:35 - None
+2025-04-24 09:04:34,287 - src.ble.ble_interface - INFO - Raw scan device: 58:41:F7:7B:92:DA - None
+2025-04-24 09:04:34,287 - src.ble.ble_interface - INFO - Raw scan device: 32:31:E8:9E:12:01 - None
+2025-04-24 09:04:34,288 - src.ble.ble_interface - INFO - Raw scan device: D8:2E:94:7A:6E:13 - None
+2025-04-24 09:04:34,288 - src.ble.ble_interface - INFO - Raw scan device: D7:4A:59:80:FC:60 - None
+2025-04-24 09:04:34,290 - src.ble.ble_interface - INFO - Raw scan device: D3:B9:6B:E1:6B:76 - None
+2025-04-24 09:04:34,292 - src.ble.ble_interface - INFO - Raw scan device: 46:0B:0D:EF:7A:DC - None
+2025-04-24 09:04:34,292 - src.ble.ble_interface - INFO - Raw scan device: F0:04:08:DF:A6:ED - None
+2025-04-24 09:04:34,292 - src.ble.ble_interface - INFO - Raw scan device: EA:99:8D:3D:80:D9 - None
+2025-04-24 09:04:34,292 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Avrcp Transport
+2025-04-24 09:04:34,292 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Hands-Free AG
+2025-04-24 09:04:34,292 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro
+2025-04-24 09:04:34,296 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Hands-Free
+2025-04-24 09:04:34,296 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro
+2025-04-24 09:04:34,296 - src.ble.ble_interface - INFO - Found AirPods in WMI: Dylan's AirPods Pro Avrcp Transport
+2025-04-24 09:04:34,296 - src.ble.ble_interface - INFO - AirPods detected in system but not in BLE scan - they may not be advertising
+2025-04-24 09:04:34,300 - src.ble.ble_interface - INFO - Scan completed. Found 0 paired devices out of 58 total
+2025-04-24 09:04:34,301 - src.ble.ble_interface - INFO - No devices found in BLE scan but AirPods detected - adding direct connection
+2025-04-24 09:04:37,901 - src.ble.ble_interface - INFO - WMI found these devices: ['Bluetooth Peripheral Device', 'JBL Go 3 Avrcp Transport', 'Belbelky Avrcp Transport', 'Microsoft Bluetooth Enumerator', 'Generic Access Profile', 'Bluetooth LE Generic Attribute Service', '55" Crystal UHD Avrcp Transport', 'Bose SLIII Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth Device (RFCOMM Protocol TDI)', 'Libratone BIRD A4A4 Avrcp Transport', 'Bluetooth Device (Personal Area Network)', 'Bluetooth Peripheral Device', 'Standard Modem over Bluetooth link', 'Bluetooth Peripheral Device', 'Dorm speaker Avrcp Transport', 'HID-compliant wireless radio controls', 'Bluetooth Peripheral Device', 'Bose SLIII', 'Dorm speaker', 'JBL Go 3', 'Bluetooth Low Energy GATT compliant HID device', 'Service Discovery Service', 'Generic Attribute Profile', 'Bluetooth Peripheral Device', "Dylan's AirPods Pro Avrcp Transport", 'Headset Audio Gateway Service', 'Bluetooth Peripheral Device', 'Libratone BIRD A4A4', 'Bluetooth Peripheral Device', 'Device Information Service', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM4)', 'ASUS Wireless Radio Control', "Dylan's AirPods Pro Hands-Free AG", 'STANMORE II Avrcp Transport', 'Device Information Service', 'STANMORE II', 'Belbelky Avrcp Transport', 'Bluetooth LE Generic Attribute Service', 'Bluetooth LE Generic Attribute Service', "Dylan's AirPods Pro", 'RAPOO BleMouse', 'Bluetooth Peripheral Device', 'Bluetooth Peripheral Device', 'Intelr PROSet/Wireless WiFi Software extension', "Dylan's AirPods Pro Hands-Free", 'Belbelky', '55" Crystal UHD Avrcp Transport', 'MX Master 3S M', 'Generic Access Profile', 'Bluetooth Peripheral Device', 'Standard Serial over Bluetooth link (COM5)', 'Libratone BIRD A4A4 Avrcp Transport', 'Generic Attribute Profile', 'Intel(R) Wireless Bluetooth(R)', 'Microsoft Bluetooth LE Enumerator', 'Bluetooth Peripheral Device', 'Bluetooth', 'A3 Avrcp Transport', 'Dorm speaker Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bluetooth Low Energy GATT compliant HID device', "Dylan's AirPods Pro", 'Bluetooth Peripheral Device', 'Device Information Service', 'A3', 'A3 Avrcp Transport', 'Belbelky', 'JBL Go 3 Avrcp Transport', 'Generic Attribute Profile', '55" Crystal UHD', "Dylan's AirPods Pro Avrcp Transport", 'STANMORE II Avrcp Transport', 'Bluetooth Peripheral Device', 'Bluetooth LE Generic Attribute Service', 'Bose SLIII Avrcp Transport']
+2025-04-24 09:04:37,901 - src.ble.ble_interface - INFO - Found AirPods: Dylan's AirPods Pro
+2025-04-24 09:04:37,901 - __main__ - INFO - Scan completed: 1 devices found
+2025-04-24 09:04:37,901 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 09:04:37] "GET /api/scan HTTP/1.1" 200 -
+2025-04-24 09:05:02,345 - __main__ - INFO - Getting services for device AIRPODS-DIRECT-01
+2025-04-24 09:05:02,351 - src.ble.ble_interface - INFO - Returning mock services for AIRPODS-DIRECT-01
+2025-04-24 09:05:02,354 - __main__ - ERROR - Service query error: Can't instantiate abstract class BleakGATTCharacteristic with abstract methods add_descriptor, descriptors, get_descriptor, handle, properties, service_handle, service_uuid, uuid
+2025-04-24 09:05:02,356 - __main__ - ERROR - Service query error details:
+Traceback (most recent call last):
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\app.py", line 241, in get_services
+    services = asyncio.run(ble_interface.get_services(device_address))
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\lib\asyncio\base_events.py", line 647, in run_until_complete
+    return future.result()
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\src\ble\ble_interface.py", line 520, in get_services
+    mock_services = get_mock_services()
+  File "c:\Users\PERSONAL\Downloads\LLM_BLE_Fuzzer\LLM_BLE_Fuzzer\src\ble\mock_airpods.py", line 90, in get_mock_services
+    char = BleakGATTCharacteristic(
+TypeError: Can't instantiate abstract class BleakGATTCharacteristic with abstract methods add_descriptor, descriptors, get_descriptor, handle, properties, service_handle, service_uuid, uuid
+2025-04-24 09:05:02,359 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 09:05:02] "[35m[1mGET /services?address=AIRPODS-DIRECT-01 HTTP/1.1[0m" 500 -
+2025-04-24 09:05:13,945 - __main__ - INFO - Received test request: device=AIRPODS-DIRECT-01, type=adaptiveTest, duration=60s, intensity=medium
+2025-04-24 09:05:13,945 - __main__ - INFO - Running test on device AIRPODS-DIRECT-01
+2025-04-24 09:05:13,949 - src.fuzzing.fuzzer_core - INFO - Running test adaptiveTest-1745456713 on AIRPODS-DIRECT-01 - Category: unknown, State: unknown
+2025-04-24 09:05:13,950 - src.fuzzing.fuzzer_core - INFO - Sending data to AIRPODS-DIRECT-01, service: 1800, char: 2A00
+2025-04-24 09:05:13,950 - src.ble.ble_interface - INFO - Sending command to AIRPODS-DIRECT-01, service: 1800, char: 2A00
+2025-04-24 09:05:13,954 - src.ble.ble_interface - INFO - Writing mock data: 00
+2025-04-24 09:05:13,954 - src.ble.mock_airpods - INFO - Mock write to 2A00: 00
+2025-04-24 09:05:13,957 - src.ble.ble_interface - INFO - Mock read response: 416972506f64732050726f
+2025-04-24 09:05:14,010 - src.llm_engine.llm_core - INFO - Analyzing device response with GPT-4 for test case: adaptiveTest-1745456713
+2025-04-24 09:05:26,934 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-24 09:05:26,959 - src.llm_engine.llm_core - INFO - GPT-4 analysis received: 1150 chars
+2025-04-24 09:05:26,959 - src.llm_engine.llm_core - INFO - Successfully parsed analysis as JSON directly
+2025-04-24 09:05:26,959 - src.llm_engine.llm_core - INFO - Analysis result: normal, severity: low
+2025-04-24 09:05:26,959 - __main__ - INFO - Test completed successfully
+2025-04-24 09:05:26,959 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 09:05:26] "POST /run_test HTTP/1.1" 200 -
+2025-04-24 09:21:52,528 - src.fuzzing.fuzzer_core - INFO - Generating test cases using LLM
+2025-04-24 09:21:52,528 - src.llm_engine.llm_core - INFO - Generating test cases with GPT-4
+2025-04-24 09:21:52,551 - openai._base_client - INFO - Retrying request to /chat/completions in 0.990900 seconds
+2025-04-24 09:22:05,737 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-04-24 09:22:05,798 - src.llm_engine.llm_core - INFO - GPT-4 response received: 1307 chars
+2025-04-24 09:22:05,810 - src.llm_engine.llm_core - INFO - Successfully parsed response directly
+2025-04-24 09:22:05,812 - src.llm_engine.llm_core - INFO - Generated 3 test cases
+2025-04-24 09:22:05,812 - src.fuzzing.fuzzer_core - INFO - Generated 3 test cases
+2025-04-24 09:22:05,817 - werkzeug - INFO - 127.0.0.1 - - [24/Apr/2025 09:22:05] "POST /generate_tests HTTP/1.1" 200 -

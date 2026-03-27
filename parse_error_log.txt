@@ -1,0 +1,78 @@
+Parsing error: Expecting ',' delimiter: line 52 column 25 (char 2630)
+
+Full response:
+
+{
+  "test_cases": [
+    {
+      "id": "TC01",
+      "name": "Unexpected State Transition Test",
+      "description": "This test forces unexpected transitions between advertising, connecting, and data exchange states.",
+      "vulnerability_category": "state-transition",
+      "service_uuid": "1800",
+      "characteristic_uuid": "2A04",
+      "payload": "0x02",
+      "secure_behavior": "Device maintains stable state without unexpected transitions.",
+      "vulnerable_behavior": "Device enters unexpected state or disconnects.",
+      "technical_explanation": "A secure device should handle state transition requests according to the BLE protocol regardless of the order or timing. Vulnerabilities can arise if the state machine is confused by unexpected transitions.",
+      "protocol_state": "Connection",
+      "edge_case_type": "state-confusion"
+    },
+    {
+      "id": "TC02",
+      "name": "Malformed Packet Length Test",
+      "description": "This test sends packets with invalid lengths to test the device's response to malformed packets.",
+      "vulnerability_category": "malformed-packet",
+      "service_uuid": "1800",
+      "characteristic_uuid": "2A00",
+      "payload": "0x02FF",
+      "secure_behavior": "Device rejects the packet or requests a valid packet.",
+      "vulnerable_behavior": "Device crashes, freezes, or accepts the packet.",
+      "technical_explanation": "A secure device should correctly handle malformed packets without causing system instability or accepting invalid data.",
+      "protocol_state": "Data Exchange",
+      "edge_case_type": "invalid-input"
+    },
+    {
+      "id": "TC03",
+      "name": "Weak Pairing Mechanism Test",
+      "description": "This test attempts to pair using a weak or insecure pairing mechanism.",
+      "vulnerability_category": "authentication",
+      "service_uuid": "1800",
+      "characteristic_uuid": "2A01",
+      "payload": "0x01",
+      "secure_behavior": "Device rejects the pairing request or requests a secure pairing method.",
+      "vulnerable_behavior": "Device accepts the insecure pairing method.",
+      "technical_explanation": "A secure device should enforce the use of secure pairing methods to prevent unauthorized access.",
+      "protocol_state": "Pairing",
+      "edge_case_type": "weak-authentication"
+    },
+    {
+      "id": "TC04",
+      "name": "Buffer Overflow Test",
+      "description": "This test sends a packet with maximum allowed length to test for potential buffer overflows.",
+      "vulnerability_category": "malformed-packet",
+      "service_uuid": "1801",
+      "characteristic_uuid": "2A05",
+      "payload": "0xFF" * 512,
+      "secure_behavior": "Device properly manages memory and prevents overflow.",
+      "vulnerable_behavior": "Device crashes, freezes, or shows other signs of improper memory management.",
+      "technical_explanation": "A secure device should correctly handle maximum-length packets without causing buffer overflows or other memory issues.",
+      "protocol_state": "Data Exchange",
+      "edge_case_type": "boundary-value"
+    },
+    {
+      "id": "TC05",
+      "name": "Authentication Bypass Test",
+      "description": "This test attempts to bypass authentication by sending requests without properly pairing.",
+      "vulnerability_category": "authentication",
+      "service_uuid": "1800",
+      "characteristic_uuid": "2A00",
+      "payload": "0x02",
+      "secure_behavior": "Device rejects the request and asks for pairing.",
+      "vulnerable_behavior": "Device accepts the request without authentication.",
+      "technical_explanation": "A secure device should enforce authentication before allowing data exchange to prevent unauthorized access.",
+      "protocol_state": "Pairing",
+      "edge_case_type": "auth-bypass"
+    }
+  ]
+}

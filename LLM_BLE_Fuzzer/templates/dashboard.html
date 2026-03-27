@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM-BLEFuzz Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #6c757d;
+            --success-color: #198754;
+            --info-color: #0dcaf0;
+            --warning-color: #ffc107;
+            --danger-color: #dc3545;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 60px;
+            background-color: #f8f9fa;
+        }
+        
+        .dashboard-card {
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            transition: transform 0.2s;
+        }
+        
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-header {
+            font-weight: bold;
+            border-top-left-radius: 10px !important;
+            border-top-right-radius: 10px !important;
+        }
+        
+        .stats-value {
+            font-size: 36px;
+            font-weight: bold;
+        }
+        
+        .stats-label {
+            font-size: 14px;
+            color: var(--secondary-color);
+        }
+        
+        .vulnerability-badge {
+            font-size: 14px;
+            padding: 5px 10px;
+            margin: 3px;
+            border-radius: 30px;
+        }
+        
+        .critical-badge {
+            background-color: var(--danger-color);
+            color: white;
+        }
+        
+        .high-badge {
+            background-color: #fd7e14;
+            color: white;
+        }
+        
+        .medium-badge {
+            background-color: var(--warning-color);
+            color: black;
+        }
+        
+        .low-badge {
+            background-color: var(--info-color);
+            color: black;
+        }
+        
+        .severity-indicator {
+            width: 12px;
+            height: 12px;
+            display: inline-block;
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+        
+        .progress {
+            height: 10px;
+            border-radius: 5px;
+        }
+        
+        #last-updated {
+            font-size: 12px;
+            color: var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/"><i class="bi bi-bluetooth"></i> LLM-BLEFuzz</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/"><i class="bi bi-house-door"></i> Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/dashboard"><i class="bi bi-graph-up"></i> Dashboard</a>
+                    </li>
+                </ul>
+                <div class="ms-auto">
+                    <span id="last-updated" class="text-white">Last update: -</span>
+                    <button id="refreshBtn" class="btn btn-outline-light btn-sm ms-2">
+                        <i class="bi bi-arrow-clockwise"></i> Refresh
+                    </button>
+                    <button id="exportBtn" class="btn btn-outline-light btn-sm ms-2">
+                        <i class="bi bi-download"></i> Export
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <!-- Summary Statistics -->
+        <div class="row mt-4">
+            <div class="col-md-12">
+                <h2>Fuzzing Results</h2>
+                <p>Test results on BLE devices and detected security vulnerabilities.</p>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- Test Statistics -->
+            <div class="col-md-3">
+                <div class="card dashboard-card bg-white">
+                    <div class="card-header bg-primary text-white">
+                        <i class="bi bi-check2-square"></i> Test Statistics
+                    </div>
+                    <div class="card-body">
+                        <div class="row text-center">
+                            <div class="col-6 mb-3">
+                                <div class="stats-value" id="totalTests">0</div>
+                                <div class="stats-label">Total Tests</div>
+                            </div>
+                            <div class="col-6 mb-3">
+                                <div class="stats-value text-success" id="successfulTests">0</div>
+                                <div class="stats-label">Successful</div>
+                            </div>
+                            <div class="col-6">
+                                <div class="stats-value text-danger" id="failedTests">0</div>
+                                <div class="stats-label">Failed</div>
+                            </div>
+                            <div class="col-6">
+                                <div class="stats-value text-warning" id="anomaliesCount">0</div>
+                                <div class="stats-label">Anomalies</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Security Vulnerabilities -->
+            <div class="col-md-3">
+                <div class="card dashboard-card bg-white">
+                    <div class="card-header bg-danger text-white">
+                        <i class="bi bi-shield-exclamation"></i> Security Vulnerabilities
+                    </div>
+                    <div class="card-body">
+                        <div class="text-center mb-3">
+                            <div class="stats-value text-danger" id="vulnerabilitiesCount">0</div>
+                            <div class="stats-label">Detected Vulnerabilities</div>
+                        </div>
+                        <div class="severity-distribution mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span><span class="severity-indicator bg-danger"></span> Critical</span>
+                                <span id="criticalCount">0</span>
+                            </div>
+                            <div class="progress mb-2">
+                                <div id="criticalProgress" class="progress-bar bg-danger" style="width: 0%"></div>
+                            </div>
+                            
+                            <div class="d-flex justify-content-between mb-1">
+                                <span><span class="severity-indicator" style="background-color: #fd7e14"></span> High</span>
+                                <span id="highCount">0</span>
+                            </div>
+                            <div class="progress mb-2">
+                                <div id="highProgress" class="progress-bar" style="width: 0%; background-color: #fd7e14"></div>
+                            </div>
+                            
+                            <div class="d-flex justify-content-between mb-1">
+                                <span><span class="severity-indicator bg-warning"></span> Medium</span>
+                                <span id="mediumCount">0</span>
+                            </div>
+                            <div class="progress mb-2">
+                                <div id="mediumProgress" class="progress-bar bg-warning" style="width: 0%"></div>
+                            </div>
+                            
+                            <div class="d-flex justify-content-between mb-1">
+                                <span><span class="severity-indicator bg-info"></span> Low</span>
+                                <span id="lowCount">0</span>
+                            </div>
+                            <div class="progress mb-2">
+                                <div id="lowProgress" class="progress-bar bg-info" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Time Information -->
+            <div class="col-md-3">
+                <div class="card dashboard-card bg-white">
+                    <div class="card-header bg-info text-white">
+                        <i class="bi bi-clock"></i> Time Information
+                    </div>
+                    <div class="card-body">
+                        <div class="row text-center">
+                            <div class="col-12 mb-3">
+                                <div class="stats-value" id="totalDuration">0s</div>
+                                <div class="stats-label">Total Test Duration</div>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <div class="stats-value" id="avgDuration">0ms</div>
+                                <div class="stats-label">Average Test Duration</div>
+                            </div>
+                            <div class="col-12">
+                                <div class="stats-label">Test Start-End</div>
+                                <div id="timeRange">-</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Test by Target Distribution -->
+            <div class="col-md-3">
+                <div class="card dashboard-card bg-white">
+                    <div class="card-header bg-success text-white">
+                        <i class="bi bi-bullseye"></i> Target Component Analysis
+                    </div>
+                    <div class="card-body">
+                        <canvas id="targetChart" height="200"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <!-- Timeline -->
+            <div class="col-md-8">
+                <div class="card dashboard-card bg-white">
+                    <div class="card-header bg-primary text-white">
+                        <i class="bi bi-graph-up"></i> Test Timeline
+                    </div>
+                    <div class="card-body">
+                        <canvas id="timelineChart" height="300"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vulnerability Types -->
+            <div class="col-md-4">
+                <div class="card dashboard-card bg-white">
+                    <div class="card-header bg-danger text-white">
+                        <i class="bi bi-exclamation-triangle"></i> Security Vulnerability Types
+                    </div>
+                    <div class="card-body">
+                        <canvas id="vulnerabilityChart" height="300"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detected Security Vulnerabilities List -->
+        <div class="row mt-4">
+            <div class="col-md-12">
+                <div class="card dashboard-card bg-white">
+                    <div class="card-header bg-danger text-white">
+                        <i class="bi bi-list-ul"></i> Detected Security Vulnerabilities
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Test ID</th>
+                                        <th>Target</th>
+                                        <th>Vulnerability Type</th>
+                                        <th>Confidence Level</th>
+                                        <th>Severity</th>
+                                        <th>Description</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="vulnerabilitiesTable">
+                                    <tr>
+                                        <td colspan="6" class="text-center">No security vulnerabilities detected yet</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Dashboard data
+        var dashboardData = {};
+        
+        // Chart objects
+        var timelineChart = null;
+        var targetChart = null;
+        var vulnerabilityChart = null;
+        
+        // When page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load data
+            loadDashboardData();
+            
+            // Refresh button
+            document.getElementById('refreshBtn').addEventListener('click', function() {
+                loadDashboardData();
+            });
+            
+            // Export button
+            document.getElementById('exportBtn').addEventListener('click', function() {
+                window.location.href = '/dashboard/export';
+            });
+            
+            // Periodic refresh (every 30 seconds)
+            setInterval(function() {
+                loadDashboardData();
+            }, 30000);
+        });
+        
+        // Load dashboard data
+        function loadDashboardData() {
+            fetch('/dashboard/data')
+                .then(response => response.json())
+                .then(data => {
+                    dashboardData = data;
+                    updateDashboard();
+                })
+                .catch(error => {
+                    console.error('Data loading error:', error);
+                });
+        }
+        
+        // Update dashboard
+        function updateDashboard() {
+            // Last update time
+            document.getElementById('last-updated').textContent = 'Last update: ' + dashboardData.last_updated;
+            
+            // Test statistics
+            document.getElementById('totalTests').textContent = dashboardData.stats.total_tests;
+            document.getElementById('successfulTests').textContent = dashboardData.stats.successful_tests;
+            document.getElementById('failedTests').textContent = dashboardData.stats.failed_tests;
+            document.getElementById('anomaliesCount').textContent = dashboardData.stats.anomalies;
+            
+            // Security vulnerabilities
+            document.getElementById('vulnerabilitiesCount').textContent = dashboardData.stats.vulnerabilities;
+            
+            // Security vulnerabilities by severity
+            var vulnerabilities = dashboardData.vulnerabilities || [];
+            var criticalCount = 0, highCount = 0, mediumCount = 0, lowCount = 0;
+            
+            vulnerabilities.forEach(function(vuln) {
+                var severity = vuln.vulnerability.severity;
+                if (severity === 'critical') criticalCount++;
+                else if (severity === 'high') highCount++;
+                else if (severity === 'medium') mediumCount++;
+                else if (severity === 'low') lowCount++;
+            });
+            
+            var totalVulns = criticalCount + highCount + mediumCount + lowCount;
+            
+            document.getElementById('criticalCount').textContent = criticalCount;
+            document.getElementById('highCount').textContent = highCount;
+            document.getElementById('mediumCount').textContent = mediumCount;
+            document.getElementById('lowCount').textContent = lowCount;
+            
+            if (totalVulns > 0) {
+                document.getElementById('criticalProgress').style.width = (criticalCount / totalVulns * 100) + '%';
+                document.getElementById('highProgress').style.width = (highCount / totalVulns * 100) + '%';
+                document.getElementById('mediumProgress').style.width = (mediumCount / totalVulns * 100) + '%';
+                document.getElementById('lowProgress').style.width = (lowCount / totalVulns * 100) + '%';
+            }
+            
+            // Time information
+            var totalDuration = dashboardData.stats.total_execution_time.toFixed(2);
+            var avgDuration = (dashboardData.stats.average_execution_time * 1000).toFixed(2);
+            
+            document.getElementById('totalDuration').textContent = totalDuration + 's';
+            document.getElementById('avgDuration').textContent = avgDuration + 'ms';
+            
+            var startTime = dashboardData.stats.start_time ? new Date(dashboardData.stats.start_time * 1000).toLocaleTimeString() : '-';
+            var endTime = dashboardData.stats.end_time ? new Date(dashboardData.stats.end_time * 1000).toLocaleTimeString() : '-';
+            document.getElementById('timeRange').textContent = startTime + ' - ' + endTime;
+            
+            // Security vulnerabilities table
+            updateVulnerabilitiesTable();
+            
+            // Update charts
+            updateCharts();
+        }
+        
+        // Update security vulnerabilities table
+        function updateVulnerabilitiesTable() {
+            var vulnerabilities = dashboardData.vulnerabilities || [];
+            var tableBody = document.getElementById('vulnerabilitiesTable');
+            
+            if (vulnerabilities.length === 0) {
+                tableBody.innerHTML = '<tr><td colspan="6" class="text-center">No security vulnerabilities detected yet</td></tr>';
+                return;
+            }
+            
+            var html = '';
+            vulnerabilities.forEach(function(vuln) {
+                var v = vuln.vulnerability;
+                var severityClass = '';
+                
+                if (v.severity === 'critical') severityClass = 'critical-badge';
+                else if (v.severity === 'high') severityClass = 'high-badge';
+                else if (v.severity === 'medium') severityClass = 'medium-badge';
+                else if (v.severity === 'low') severityClass = 'low-badge';
+                
+                html += `
+                    <tr>
+                        <td>${vuln.test_id}</td>
+                        <td>${vuln.target}</td>
+                        <td>${v.potential_vulnerabilities ? v.potential_vulnerabilities.join(', ') : '-'}</td>
+                        <td>${v.confidence}%</td>
+                        <td><span class="badge ${severityClass}">${v.severity}</span></td>
+                        <td>${v.details}</td>
+                    </tr>
+                `;
+            });
+            
+            tableBody.innerHTML = html;
+        }
+        
+        // Update charts
+        function updateCharts() {
+            updateTimelineChart();
+            updateTargetChart();
+            updateVulnerabilityChart();
+        }
+        
+        // Update timeline chart
+        function updateTimelineChart() {
+            var timeline = dashboardData.timeline || [];
+            var ctx = document.getElementById('timelineChart').getContext('2d');
+            
+            var labels = [];
+            var successData = [];
+            var failData = [];
+            var anomalyData = [];
+            var executionTimes = [];
+            
+            timeline.forEach(function(point, index) {
+                labels.push('Test ' + (index + 1));
+                successData.push(point.success ? 1 : 0);
+                failData.push(!point.success ? 1 : 0);
+                anomalyData.push(point.anomaly ? 1 : 0);
+                executionTimes.push(point.execution_time);
+            });
+            
+            if (timelineChart) {
+                timelineChart.data.labels = labels;
+                timelineChart.data.datasets[0].data = executionTimes;
+                timelineChart.data.datasets[1].data = successData;
+                timelineChart.data.datasets[2].data = failData;
+                timelineChart.data.datasets[3].data = anomalyData;
+                timelineChart.update();
+            } else {
+                timelineChart = new Chart(ctx, {
+                    type: 'line',
+                    data: {
+                        labels: labels,
+                        datasets: [
+                            {
+                                label: 'Execution Time (s)',
+                                data: executionTimes,
+                                borderColor: '#6610f2',
+                                backgroundColor: 'rgba(102, 16, 242, 0.1)',
+                                borderWidth: 2,
+                                fill: true,
+                                yAxisID: 'y1'
+                            },
+                            {
+                                label: 'Successful',
+                                data: successData,
+                                borderColor: '#198754',
+                                backgroundColor: 'rgba(25, 135, 84, 0.5)',
+                                borderWidth: 1,
+                                pointRadius: 5,
+                                type: 'scatter',
+                                yAxisID: 'y'
+                            },
+                            {
+                                label: 'Failed',
+                                data: failData,
+                                borderColor: '#dc3545',
+                                backgroundColor: 'rgba(220, 53, 69, 0.5)',
+                                borderWidth: 1,
+                                pointRadius: 5,
+                                type: 'scatter',
+                                yAxisID: 'y'
+                            },
+                            {
+                                label: 'Anomaly',
+                                data: anomalyData,
+                                borderColor: '#ffc107',
+                                backgroundColor: 'rgba(255, 193, 7, 0.5)',
+                                borderWidth: 1,
+                                pointRadius: 5,
+                                type: 'scatter',
+                                yAxisID: 'y'
+                            }
+                        ]
+                    },
+                    options: {
+                        responsive: true,
+                        interaction: {
+                            mode: 'index',
+                            intersect: false,
+                        },
+                        scales: {
+                            y: {
+                                type: 'linear',
+                                display: true,
+                                position: 'left',
+                                min: 0,
+                                max: 1.2,
+                                ticks: {
+                                    stepSize: 1
+                                }
+                            },
+                            y1: {
+                                type: 'linear',
+                                display: true,
+                                position: 'right',
+                                min: 0,
+                                grid: {
+                                    drawOnChartArea: false
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+        }
+        
+        // Update target chart
+        function updateTargetChart() {
+            var targetSummary = dashboardData.target_summary || {};
+            var ctx = document.getElementById('targetChart').getContext('2d');
+            
+            var targets = Object.keys(targetSummary);
+            var totalTests = [];
+            var vulnerabilitiesData = [];
+            
+            targets.forEach(function(target) {
+                totalTests.push(targetSummary[target].total);
+                vulnerabilitiesData.push(targetSummary[target].vulnerabilities);
+            });
+            
+            if (targetChart) {
+                targetChart.data.labels = targets;
+                targetChart.data.datasets[0].data = totalTests;
+                targetChart.data.datasets[1].data = vulnerabilitiesData;
+                targetChart.update();
+            } else {
+                targetChart = new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: targets,
+                        datasets: [
+                            {
+                                label: 'Total Tests',
+                                data: totalTests,
+                                backgroundColor: 'rgba(13, 110, 253, 0.7)',
+                                borderColor: 'rgba(13, 110, 253, 1)',
+                                borderWidth: 1
+                            },
+                            {
+                                label: 'Security Vulnerabilities',
+                                data: vulnerabilitiesData,
+                                backgroundColor: 'rgba(220, 53, 69, 0.7)',
+                                borderColor: 'rgba(220, 53, 69, 1)',
+                                borderWidth: 1
+                            }
+                        ]
+                    },
+                    options: {
+                        responsive: true,
+                        scales: {
+                            y: {
+                                beginAtZero: true
+                            }
+                        }
+                    }
+                });
+            }
+        }
+        
+        // Update vulnerability chart
+        function updateVulnerabilityChart() {
+            var vulnerabilitySummary = dashboardData.vulnerability_summary || {};
+            var ctx = document.getElementById('vulnerabilityChart').getContext('2d');
+            
+            var types = Object.keys(vulnerabilitySummary);
+            var counts = [];
+            
+            types.forEach(function(type) {
+                counts.push(vulnerabilitySummary[type]);
+            });
+            
+            if (types.length === 0) {
+                types = ['Not Found'];
+                counts = [1];
+            }
+            
+            if (vulnerabilityChart) {
+                vulnerabilityChart.data.labels = types;
+                vulnerabilityChart.data.datasets[0].data = counts;
+                vulnerabilityChart.update();
+            } else {
+                vulnerabilityChart = new Chart(ctx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: types,
+                        datasets: [{
+                            data: counts,
+                            backgroundColor: [
+                                'rgba(220, 53, 69, 0.7)',
+                                'rgba(253, 126, 20, 0.7)',
+                                'rgba(255, 193, 7, 0.7)',
+                                'rgba(13, 202, 240, 0.7)',
+                                'rgba(13, 110, 253, 0.7)',
+                                'rgba(102, 16, 242, 0.7)',
+                                'rgba(214, 51, 132, 0.7)',
+                                'rgba(25, 135, 84, 0.7)'
+                            ],
+                            borderColor: [
+                                'rgba(220, 53, 69, 1)',
+                                'rgba(253, 126, 20, 1)',
+                                'rgba(255, 193, 7, 1)',
+                                'rgba(13, 202, 240, 1)',
+                                'rgba(13, 110, 253, 1)',
+                                'rgba(102, 16, 242, 1)',
+                                'rgba(214, 51, 132, 1)',
+                                'rgba(25, 135, 84, 1)'
+                            ],
+                            borderWidth: 1
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            legend: {
+                                position: 'bottom'
+                            }
+                        }
+                    }
+                });
+            }
+        }
+    </script>
+</body>
+</html>
